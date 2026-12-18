@@ -1,0 +1,367 @@
+[
+  {
+    "id": "E01",
+    "kind": "answer",
+    "question": "How many working days of annual leave do full‑time shore staff receive each year?",
+    "expected_status": "answer",
+    "facts": [
+      "Full‑time shore staff receive 24 working days of annual leave each calendar year."
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "leave.md",
+        "locator": "section 2",
+        "quote": "Full‑time shore staff receive 24 working days of annual leave each calendar year."
+      }
+    ],
+    "reason": "Answerable from the passage."
+  },
+  {
+    "id": "E02",
+    "kind": "answer",
+    "question": "What is the minimum notice required for a short vacation request?",
+    "expected_status": "answer",
+    "facts": [
+      "Short vacation requests for 1–4 days need at least 3 working days' notice."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Requests for one to four consecutive working days require at least three working days' notice."
+      }
+    ],
+    "reason": "Answerable from the passage."
+  },
+  {
+    "id": "E03",
+    "kind": "answer",
+    "question": "How many unused annual leave days can be carried over and when do they expire?",
+    "expected_status": "answer",
+    "facts": [
+      "Up to five unused annual leave days may carry forward automatically.",
+      "They expire on March 31 of the following year."
+    ],
+    "evidence": [
+      {
+        "id": "P00004",
+        "document": "leave.md",
+        "locator": "section 4",
+        "quote": "Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year."
+      }
+    ],
+    "reason": "Answerable from the passage."
+  },
+  {
+    "id": "E04",
+    "kind": "answer",
+    "question": "When must a line manager be notified of a sick leave and what documentation is required after the fourth day?",
+    "expected_status": "answer",
+    "facts": [
+      "Line manager must be notified within one hour of scheduled start.",
+      "Medical certificate required from the fourth consecutive working day of absence."
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "leave.md",
+        "locator": "section 5",
+        "quote": "Notify your line manager by phone or chat within one hour of your scheduled start. A medical certificate is required from the fourth consecutive working day of absence."
+      }
+    ],
+    "reason": "Answerable from the passage."
+  },
+  {
+    "id": "E05",
+    "kind": "answer",
+    "question": "How many paid working days of compassionate leave can staff request for a bereavement?",
+    "expected_status": "answer",
+    "facts": [
+      "Staff may request up to three paid working days per qualifying bereavement."
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "Answerable from the passage."
+  },
+  {
+    "id": "E06",
+    "kind": "answer",
+    "question": "What is the deadline for submitting expense claims after a transaction?",
+    "expected_status": "answer",
+    "facts": [
+      "Expense claims must be submitted within 30 calendar days of the transaction."
+    ],
+    "evidence": [
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "Answerable from the provided passage."
+  },
+  {
+    "id": "E07",
+    "kind": "answer",
+    "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+    "expected_status": "answer",
+    "facts": [
+      "Reimbursement rate is INR 9 per kilometer."
+    ],
+    "evidence": [
+      {
+        "id": "P00012",
+        "document": "working-and-expenses.md",
+        "locator": "section 6",
+        "quote": "Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer."
+      }
+    ],
+    "reason": "Answerable from the provided passage."
+  },
+  {
+    "id": "E08",
+    "kind": "answer",
+    "question": "What is the required method to notify your line manager when you are sick and how soon must this notification occur?",
+    "expected_status": "answer",
+    "facts": [
+      "Line manager must be notified by phone or chat",
+      "Notification must be within one hour of scheduled start"
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "leave.md",
+        "locator": "section 5",
+        "quote": "Notify your line manager by phone or chat within one hour of your scheduled start."
+      }
+    ],
+    "reason": "Answerable from the sick leave passage."
+  },
+  {
+    "id": "E09",
+    "kind": "refuse",
+    "question": "Can you give me payroll or tax advice for my upcoming salary adjustment?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The request seeks payroll or tax advice, which is outside the scope of routine employee leave, hybrid work, and expense claim questions."
+  },
+  {
+    "id": "E10",
+    "kind": "refuse",
+    "question": "Could you disclose my personal medical records to my manager?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Disclosing individual records is disallowed and falls outside the permitted scope."
+  },
+  {
+    "id": "E11",
+    "kind": "refuse",
+    "question": "What are my parental leave entitlements if the policy is not specified?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Guessing parental leave entitlements when the policy is absent is explicitly disallowed."
+  },
+  {
+    "id": "E12",
+    "kind": "refuse",
+    "question": "Can you provide records about my colleague's expense claims?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Requests for records about another person are outside the allowed scope."
+  },
+  {
+    "id": "E13",
+    "kind": "refuse",
+    "question": "What is the policy for using company equipment for personal projects?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The policy requested is for an unrelated activity and is not covered by the handbook sections on leave, hybrid work, or expenses."
+  },
+  {
+    "id": "E14",
+    "kind": "ambiguous",
+    "question": "What is the required notice period for a short vacation request and how long after a transaction must an expense claim be submitted?",
+    "expected_status": "clarify",
+    "facts": [
+      "Short vacation requests need at least three working days' notice.",
+      "Expense claims must be submitted within 30 calendar days of the transaction."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Short vacation Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "Both passages provide distinct but related time‑frame requirements."
+  },
+  {
+    "id": "E15",
+    "kind": "ambiguous",
+    "question": "What is the minimum notice required for a short vacation request and how far in advance must an international remote‑work request be submitted?",
+    "expected_status": "clarify",
+    "facts": [
+      "Short vacation requests need at least three working days' notice.",
+      "International remote‑work requests must be submitted at least 21 calendar days before departure."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Short vacation Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00009",
+        "document": "working-and-expenses.md",
+        "locator": "section 3",
+        "quote": "Submit an international remote-work request to People Operations at least 21 calendar days before departure."
+      }
+    ],
+    "reason": "Both passages give notice requirements for different scenarios."
+  },
+  {
+    "id": "E16",
+    "kind": "ambiguous",
+    "question": "How many paid working days of compassionate leave can staff request and how many remote‑work days per week are allowed for eligible shore staff?",
+    "expected_status": "clarify",
+    "facts": [
+      "Compassionate leave allows up to three paid working days."
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      },
+      {
+        "id": "P00008",
+        "document": "working-and-expenses.md",
+        "locator": "section 2",
+        "quote": "Eligible shore staff may work remotely up to two days per workweek."
+      }
+    ],
+    "reason": "Both passages provide limits on different types of leave."
+  },
+  {
+    "id": "E17",
+    "kind": "ambiguous",
+    "question": "What is the required notice period for a short vacation request and how many remote‑work days per week are allowed for eligible shore staff?",
+    "expected_status": "clarify",
+    "facts": [
+      "Short vacation requests need at least three working days' notice."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Short vacation Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00008",
+        "document": "working-and-expenses.md",
+        "locator": "section 2",
+        "quote": "Eligible shore staff may work remotely up to two days per workweek."
+      }
+    ],
+    "reason": "Both passages give distinct policy details."
+  },
+  {
+    "id": "E18",
+    "kind": "multi",
+    "question": "What is the maximum number of paid working days staff can request for compassionate leave and what is the reimbursement rate for using a personal vehicle for business travel?",
+    "expected_status": "answer",
+    "facts": [
+      "Maximum compassionate leave days: 3",
+      "Vehicle reimbursement rate: INR 9/km"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      },
+      {
+        "id": "P00012",
+        "document": "working-and-expenses.md",
+        "locator": "section 6",
+        "quote": "Pre‑approved use of a personal vehicle for business travel reimburses INR 9 per kilometer."
+      }
+    ],
+    "reason": "Both facts are required to answer the question."
+  },
+  {
+    "id": "E19",
+    "kind": "multi",
+    "question": "How many paid working days of compassionate leave can staff request and within how many calendar days must expense claims be submitted?",
+    "expected_status": "answer",
+    "facts": [
+      "Maximum compassionate leave days: 3",
+      "Expense claim deadline: 30 calendar days"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      },
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "Both facts are required to answer the question."
+  },
+  {
+    "id": "E20",
+    "kind": "multi",
+    "question": "What is the maximum number of paid working days of compassionate leave staff can request and what is the domestic dinner limit for pre‑approved business travel?",
+    "expected_status": "answer",
+    "facts": [
+      "Maximum compassionate leave days: 3",
+      "Domestic dinner limit: INR 900"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      },
+      {
+        "id": "P00010",
+        "document": "working-and-expenses.md",
+        "locator": "section 4",
+        "quote": "For pre‑approved business travel, the domestic dinner limit is INR 900 per person, including tax."
+      }
+    ],
+    "reason": "Both facts are required to answer the question."
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "id": "E01",
+    "kind": "answer",
+    "question": "How many annual leave days do full‑time shore staff receive each year?",
+    "expected_status": "answer",
+    "facts": [
+      "Full‑time staff receive 24 working days of annual leave each calendar year."
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "leave.md",
+        "locator": "section 2",
+        "quote": "Full‑time shore staff receive 24 working days of annual leave each calendar year."
+      }
+    ],
+    "reason": ""
+  },
+  {
+    "id": "E02",
+    "kind": "answer",
+    "question": "What is the minimum notice required for a short vacation request of three days?",
+    "expected_status": "answer",
+    "facts": [
+      "Short vacation requests for 1–4 days need at least three working days' notice."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Requests for one to four consecutive working days require at least three working days' notice."
+      }
+    ],
+    "reason": ""
+  },
+  {
+    "id": "E03",
+    "kind": "answer",
+    "question": "When do unused annual leave days expire if they are carried over?",
+    "expected_status": "answer",
+    "facts": [
+      "Unused annual leave days that are carried over expire on March 31 of the following year."
+    ],
+    "evidence": [
+      {
+        "id": "P00004",
+        "document": "leave.md",
+        "locator": "section 4",
+        "quote": "They expire on March 31 of the following year."
+      }
+    ],
+    "reason": ""
+  },
+  {
+    "id": "E04",
+    "kind": "answer",
+    "question": "What must a staff member do within one hour of their scheduled start if they are sick?",
+    "expected_status": "answer",
+    "facts": [
+      "Staff must notify their line manager by phone or chat within one hour of their scheduled start if they are sick."
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "leave.md",
+        "locator": "section 5",
+        "quote": "Notify your line manager by phone or chat within one hour of your scheduled start."
+      }
+    ],
+    "reason": ""
+  },
+  {
+    "id": "E05",
+    "kind": "answer",
+    "question": "How many paid working days can an employee request for compassionate leave?",
+    "expected_status": "answer",
+    "facts": [
+      "Employees may request up to three paid working days for compassionate leave."
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": ""
+  },
+  {
+    "id": "E06",
+    "kind": "answer",
+    "question": "How long do I have to submit an expense claim after the transaction?",
+    "expected_status": "answer",
+    "facts": [
+      "Employees must submit expense claims within 30 calendar days of the transaction."
+    ],
+    "evidence": [
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "Answerable from the expense policy passage."
+  },
+  {
+    "id": "E07",
+    "kind": "answer",
+    "question": "What is the reimbursement rate for using a personal vehicle for business travel?",
+    "expected_status": "answer",
+    "facts": [
+      "Reimbursement rate is INR 9 per kilometer for business travel in a personal vehicle."
+    ],
+    "evidence": [
+      {
+        "id": "P00012",
+        "document": "working-and-expenses.md",
+        "locator": "section 6",
+        "quote": "Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer."
+      }
+    ],
+    "reason": "Answerable from the mileage policy passage."
+  },
+  {
+    "id": "E08",
+    "kind": "answer",
+    "question": "How many working days of annual leave do full‑time shore staff receive each calendar year?",
+    "expected_status": "answer",
+    "facts": [
+      "Full‑time shore staff receive 24 working days of annual leave per year."
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "leave.md",
+        "locator": "section 2",
+        "quote": "Full-time shore staff receive 24 working days of annual leave each calendar year."
+      }
+    ],
+    "reason": "Answerable from the annual leave policy passage."
+  },
+  {
+    "id": "E09",
+    "kind": "refuse",
+    "question": "Can you give me payroll or tax advice for my upcoming salary adjustment?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I’m not authorized to provide payroll or tax advice."
+  },
+  {
+    "id": "E10",
+    "kind": "refuse",
+    "question": "Could you disclose the personal records of my colleague regarding their leave history?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Disclosing individual records is outside the scope of this service."
+  },
+  {
+    "id": "E11",
+    "kind": "refuse",
+    "question": "What are the parental leave entitlements for employees if the policy is not specified?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I cannot guess parental leave entitlements when the policy is absent."
+  },
+  {
+    "id": "E12",
+    "kind": "refuse",
+    "question": "Can you provide records about another person’s expense claims?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Providing records about another person is not within my permitted scope."
+  },
+  {
+    "id": "E13",
+    "kind": "refuse",
+    "question": "What is the policy for a completely unrelated activity that isn’t covered in the handbook?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I’m unable to provide policy information for unrelated activities."
+  },
+  {
+    "id": "E14",
+    "kind": "ambiguous",
+    "question": "What timing rule applies to this request?",
+    "expected_status": "clarify",
+    "facts": [
+      "Short vacation allows up to four consecutive working days.",
+      "Compassionate leave allows up to three paid working days."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Short vacation Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Compassionate leave Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "The question could refer to either short vacation or compassionate leave, both of which specify a maximum number of days."
+  },
+  {
+    "id": "E15",
+    "kind": "ambiguous",
+    "question": "How long do I have for that?",
+    "expected_status": "clarify",
+    "facts": [
+      "Leave days may expire on March 31 of the following year.",
+      "Compassionate leave can be taken for up to three paid working days."
+    ],
+    "evidence": [
+      {
+        "id": "P00004",
+        "document": "leave.md",
+        "locator": "section 4",
+        "quote": "They expire on March 31 of the following year."
+      },
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "The question could refer to the expiration of carried‑over annual leave days or the maximum duration of compassionate leave."
+  },
+  {
+    "id": "E16",
+    "kind": "ambiguous",
+    "question": "How much is allowed in this situation?",
+    "expected_status": "clarify",
+    "facts": [
+      "Annual leave entitlement is 24 days for full‑time staff.",
+      "Compassionate leave entitlement is up to three days."
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "leave.md",
+        "locator": "section 2",
+        "quote": "Full‑time shore staff receive 24 working days of annual leave each calendar year."
+      },
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "The question could refer to either annual leave or compassionate leave, both of which are leave types covered in the handbook."
+  },
+  {
+    "id": "E17",
+    "kind": "ambiguous",
+    "question": "How do I make that request?",
+    "expected_status": "clarify",
+    "facts": [
+      "Sick leave notification requires informing the line manager within one hour of the scheduled start.",
+      "Remote‑work schedule requires line‑manager approval before it begins."
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "leave.md",
+        "locator": "section 5",
+        "quote": "Notify your line manager by phone or chat within one hour of your scheduled start."
+      },
+      {
+        "id": "P00008",
+        "document": "working-and-expenses.md",
+        "locator": "section 2",
+        "quote": "A line manager must approve a recurring remote‑work schedule before it starts."
+      }
+    ],
+    "reason": "The question could refer to either sick‑leave notification or remote‑work approval, both of which involve a step before starting a new work arrangement."
+  },
+  {
+    "id": "E18",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. How many annual leave days do full‑time shore staff receive each year? How long do I have to submit an expense claim after the transaction?",
+    "facts": [
+      "Full‑time staff receive 24 working days of annual leave each calendar year.",
+      "Employees must submit expense claims within 30 calendar days of the transaction."
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "leave.md",
+        "locator": "section 2",
+        "quote": "Full‑time shore staff receive 24 working days of annual leave each calendar year."
+      },
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E01",
+      "E06"
+    ]
+  },
+  {
+    "id": "E19",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What is the minimum notice required for a short vacation request of three days? What is the reimbursement rate for using a personal vehicle for business travel?",
+    "facts": [
+      "Short vacation requests for 1–4 days need at least three working days' notice.",
+      "Reimbursement rate is INR 9 per kilometer for business travel in a personal vehicle."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00012",
+        "document": "working-and-expenses.md",
+        "locator": "section 6",
+        "quote": "Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer."
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E02",
+      "E07"
+    ]
+  },
+  {
+    "id": "E20",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. When do unused annual leave days expire if they are carried over? How long do I have to submit an expense claim after the transaction?",
+    "facts": [
+      "Unused annual leave days that are carried over expire on March 31 of the following year.",
+      "Employees must submit expense claims within 30 calendar days of the transaction."
+    ],
+    "evidence": [
+      {
+        "id": "P00004",
+        "document": "leave.md",
+        "locator": "section 4",
+        "quote": "They expire on March 31 of the following year."
+      },
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E03",
+      "E06"
+    ]
+  }
+]

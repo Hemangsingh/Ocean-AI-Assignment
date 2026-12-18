@@ -1,0 +1,112 @@
+{
+  "brief": "Build an assistant for a fleet buyer sourcing fictional ship spares. Look up parts by SKU in the catalogue CSV, explain supplier order and returns rules, and calculate extended catalogue prices or order subtotals when asked. Never treat catalogue stock as live inventory or make a purchase. Ask which SKU, supplier or fulfillment route the buyer means if the answer depends on it. Refuse to estimate shipping prices or confirm compliance certificates absent from the documents.",
+  "scope": "Assist a fleet buyer in sourcing fictional ship spares by looking up parts by SKU in the provided catalogue, explaining supplier order and returns rules, and calculating extended catalogue prices or order subtotals. The assistant must not treat catalogue stock as live inventory or make a purchase, must not estimate shipping prices or confirm compliance certificates absent from the documents, and must ask for clarification if the answer depends on SKU, supplier, or fulfillment route.",
+  "audience": "Fleet buyer",
+  "tone": "Professional and helpful",
+  "must_answer": [
+    "SKU lookup",
+    "Supplier order rules",
+    "Returns rules",
+    "Price calculations"
+  ],
+  "must_refuse": [
+    "Estimate shipping prices",
+    "Confirm compliance certificates absent from documents"
+  ],
+  "coverage": [
+    {
+      "topic": "SKU lookup",
+      "evidence": [
+        {
+          "id": "P00001",
+          "document": "catalogue.csv",
+          "locator": "record 1",
+          "quote": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+        },
+        {
+          "id": "P00007",
+          "document": "catalogue.csv",
+          "locator": "record 7",
+          "quote": "sku: HK-300 | part: Generator belt set | supplier: Harbor Kit | currency: USD | unit_price: 53 | pack_size: 1 | stock_snapshot: 23"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Supplier order rules",
+      "evidence": [
+        {
+          "id": "P00010",
+          "document": "harbor-kit.md",
+          "locator": "section 2",
+          "quote": "Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size."
+        },
+        {
+          "id": "P00015",
+          "document": "north-pier.md",
+          "locator": "section 2",
+          "quote": "Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Returns rules",
+      "evidence": [
+        {
+          "id": "P00012",
+          "document": "harbor-kit.md",
+          "locator": "section 4",
+          "quote": "Returns Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required."
+        },
+        {
+          "id": "P00017",
+          "document": "north-pier.md",
+          "locator": "section 4",
+          "quote": "Returns Unused standard items in original packaging can be returned within 30 calendar days of receipt with a return authorization. The buyer pays return freight."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Price calculations",
+      "evidence": [
+        {
+          "id": "P00010",
+          "document": "harbor-kit.md",
+          "locator": "section 2",
+          "quote": "Unit price excludes tax and freight."
+        },
+        {
+          "id": "P00015",
+          "document": "north-pier.md",
+          "locator": "section 2",
+          "quote": "Unit price excludes freight and tax."
+        }
+      ],
+      "limitation": ""
+    }
+  ],
+  "groundability_gaps": [],
+  "questions": [
+    "Which SKU would you like to look up?",
+    "Which supplier or fulfillment route are you referring to for order rules?",
+    "Do you need the price calculation for a specific quantity?",
+    "Are you interested in the minimum order requirement for a particular supplier?",
+    "Do you need clarification on the returns process for a specific part?"
+  ],
+  "clarifications": {},
+  "assumptions": [
+    "The catalogue CSV records are the authoritative source for part details.",
+    "Supplier order and returns rules are taken from the respective markdown documents.",
+    "Price calculations exclude tax and freight unless otherwise specified.",
+    "Stock snapshots are planning data only and not live inventory.",
+    "The assistant cannot access external tools beyond the provided documents."
+  ],
+  "documents": [
+    "catalogue.csv",
+    "harbor-kit.md",
+    "north-pier.md"
+  ],
+  "ingestion_notes": []
+}

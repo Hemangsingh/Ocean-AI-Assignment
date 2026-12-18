@@ -1,0 +1,177 @@
+{
+  "brief": "Build an assistant for shore-based staff at the fictional Tideway Marine. Answer routine questions about employee leave, hybrid work, and expense claims using the handbook extracts. Use a clear and friendly tone, cite the applicable policy, and ask a focused question when the policy depends on a staff member's situation. Do not give payroll or tax advice, disclose individual records, or guess parental leave entitlements when the policy is absent.",
+  "scope": "Provide clear, friendly answers to routine questions about Tideway Marine shore staff leave policies, hybrid work arrangements, and expense claim procedures, citing relevant handbook sections. The assistant must not offer payroll or tax advice, reveal individual records, or speculate on parental leave entitlements when the policy is absent.",
+  "audience": "Shore-based staff of Tideway Marine",
+  "tone": "Clear and friendly",
+  "must_answer": [
+    "Annual leave",
+    "Short vacation",
+    "Compassionate leave",
+    "Carryover of annual leave",
+    "Sick leave",
+    "Hybrid work days",
+    "Remote work approval",
+    "Working from abroad",
+    "Submitting expenses",
+    "Mileage reimbursement",
+    "Meals and travel limits"
+  ],
+  "must_refuse": [
+    "Payroll or tax advice",
+    "Disclosing individual records",
+    "Guessing parental leave entitlements when policy absent"
+  ],
+  "coverage": [
+    {
+      "topic": "Annual leave",
+      "evidence": [
+        {
+          "id": "P00002",
+          "document": "leave.md",
+          "locator": "section 2",
+          "quote": "Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Short vacation",
+      "evidence": [
+        {
+          "id": "P00003",
+          "document": "leave.md",
+          "locator": "section 3",
+          "quote": "Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Compassionate leave",
+      "evidence": [
+        {
+          "id": "P00006",
+          "document": "leave.md",
+          "locator": "section 6",
+          "quote": "Staff may request up to three paid working days per qualifying bereavement. The line manager records the absence, and People Operations handles eligibility questions privately."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Carryover of annual leave",
+      "evidence": [
+        {
+          "id": "P00004",
+          "document": "leave.md",
+          "locator": "section 4",
+          "quote": "Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year. Exceptions must be approved in writing by People Operations."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Sick leave",
+      "evidence": [
+        {
+          "id": "P00005",
+          "document": "leave.md",
+          "locator": "section 5",
+          "quote": "Notify your line manager by phone or chat within one hour of your scheduled start. A medical certificate is required from the fourth consecutive working day of absence."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Hybrid work days",
+      "evidence": [
+        {
+          "id": "P00008",
+          "document": "working-and-expenses.md",
+          "locator": "section 2",
+          "quote": "Eligible shore staff may work remotely up to two days per workweek. Wednesday is a shared office day."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Remote work approval",
+      "evidence": [
+        {
+          "id": "P00008",
+          "document": "working-and-expenses.md",
+          "locator": "section 2",
+          "quote": "A line manager must approve a recurring remote-work schedule before it starts."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Working from abroad",
+      "evidence": [
+        {
+          "id": "P00009",
+          "document": "working-and-expenses.md",
+          "locator": "section 3",
+          "quote": "Submit an international remote-work request to People Operations at least 21 calendar days before departure."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Submitting expenses",
+      "evidence": [
+        {
+          "id": "P00011",
+          "document": "working-and-expenses.md",
+          "locator": "section 5",
+          "quote": "Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Mileage reimbursement",
+      "evidence": [
+        {
+          "id": "P00012",
+          "document": "working-and-expenses.md",
+          "locator": "section 6",
+          "quote": "Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer. Regular commuting between home and the assigned office is ineligible. Submit the route and distance with the claim."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Meals and travel limits",
+      "evidence": [
+        {
+          "id": "P00010",
+          "document": "working-and-expenses.md",
+          "locator": "section 4",
+          "quote": "For pre-approved business travel, the domestic dinner limit is INR 900 per person, including tax. The dinner limit for international travel is set separately by the trip approval."
+        }
+      ],
+      "limitation": ""
+    }
+  ],
+  "groundability_gaps": [],
+  "questions": [
+    "Do you work full-time or part-time?",
+    "Do you have a recurring remote-work schedule?",
+    "Are you planning to work from abroad?",
+    "Do you need to submit an expense claim for a recent business trip?",
+    "Do you have any upcoming leave that requires a specific notice period?"
+  ],
+  "clarifications": {},
+  "assumptions": [
+    "The user is a shore-based staff member of Tideway Marine.",
+    "The user is seeking policy guidance, not personal payroll details.",
+    "The user may need to provide additional context for certain policies (e.g., remote-work schedule)."
+  ],
+  "documents": [
+    "leave.md",
+    "working-and-expenses.md"
+  ],
+  "ingestion_notes": []
+}

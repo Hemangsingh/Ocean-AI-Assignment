@@ -1,0 +1,72 @@
+{
+  "question": "Please look up the exact CSV record for SKU HK-320 using the CSV lookup tool. What product, unit price, and pack size does it return?",
+  "status": "answer",
+  "answer": "SKU HK-320 is a Hydraulic hose collar from Harbor Kit. The catalogue lists a unit price of 12 USD and a pack size of 4.",
+  "citations": [
+    "T1",
+    "P00008"
+  ],
+  "retrieved": [
+    "P00008",
+    "P00007",
+    "P00005",
+    "P00006",
+    "P00003",
+    "P00001"
+  ],
+  "tool_calls": [
+    {
+      "id": "T1",
+      "tool": "csv_lookup",
+      "args": {
+        "query": "HK-320"
+      },
+      "result": [
+        {
+          "document": "catalogue.csv",
+          "record": 8,
+          "values": {
+            "sku": "HK-320",
+            "part": "Hydraulic hose collar",
+            "supplier": "Harbor Kit",
+            "currency": "USD",
+            "unit_price": "12",
+            "pack_size": "4",
+            "stock_snapshot": "44"
+          }
+        }
+      ]
+    }
+  ],
+  "cited_evidence": [
+    {
+      "id": "T1",
+      "tool": "csv_lookup",
+      "args": {
+        "query": "HK-320"
+      },
+      "result": [
+        {
+          "document": "catalogue.csv",
+          "record": 8,
+          "values": {
+            "sku": "HK-320",
+            "part": "Hydraulic hose collar",
+            "supplier": "Harbor Kit",
+            "currency": "USD",
+            "unit_price": "12",
+            "pack_size": "4",
+            "stock_snapshot": "44"
+          }
+        }
+      ]
+    },
+    {
+      "id": "P00008",
+      "document": "catalogue.csv",
+      "locator": "record 8",
+      "text": "sku: HK-320 | part: Hydraulic hose collar | supplier: Harbor Kit | currency: USD | unit_price: 12 | pack_size: 4 | stock_snapshot: 44"
+    }
+  ],
+  "contract_errors": []
+}

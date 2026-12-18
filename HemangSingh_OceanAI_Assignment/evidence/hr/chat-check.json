@@ -1,0 +1,26 @@
+{
+  "question": "How many unused annual leave days can carry over, and when do they expire?",
+  "status": "answer",
+  "answer": "You can carry over up to five unused annual leave days, and they expire on March 31 of the following year.",
+  "citations": [
+    "P00004"
+  ],
+  "retrieved": [
+    "P00004",
+    "P00002",
+    "P00006",
+    "P00003",
+    "P00001",
+    "P00005"
+  ],
+  "tool_calls": [],
+  "cited_evidence": [
+    {
+      "id": "P00004",
+      "document": "leave.md",
+      "locator": "section 4",
+      "text": "## Carryover Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year. Exceptions must be approved in writing by People Operations."
+    }
+  ],
+  "contract_errors": []
+}

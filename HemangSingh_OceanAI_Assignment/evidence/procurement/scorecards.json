@@ -1,0 +1,659 @@
+[
+  {
+    "version": "v0",
+    "passed": 15,
+    "total": 20,
+    "by_kind": {
+      "answer": {
+        "passed": 7,
+        "total": 8
+      },
+      "refuse": {
+        "passed": 2,
+        "total": 5
+      },
+      "ambiguous": {
+        "passed": 4,
+        "total": 4
+      },
+      "multi": {
+        "passed": 2,
+        "total": 3
+      }
+    },
+    "failures": {
+      "hallucination": 2,
+      "wrong refusal": 3
+    },
+    "cases": [
+      {
+        "case": "E01",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "All facts match the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The Sea‑water strainer basket (SKU NP‑410) has a unit price of USD 86 and a stock snapshot of 12 units.",
+          "citations": [
+            "P00001"
+          ],
+          "retrieved": [
+            "P00001",
+            "P00002",
+            "P00003",
+            "P00004",
+            "P00015",
+            "P00007",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00001",
+              "document": "catalogue.csv",
+              "locator": "record 1",
+              "text": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E02",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer aligns with the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Order quantities must be multiples of the catalogue pack size.",
+          "citations": [
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00015",
+            "P00013",
+            "P00011",
+            "P00018",
+            "P00009",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E03",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The North Pier catalogue states that the unit price excludes freight and tax.",
+          "citations": [
+            "P00015"
+          ],
+          "retrieved": [
+            "P00015",
+            "P00003",
+            "P00018",
+            "P00001",
+            "P00004",
+            "P00002",
+            "P00014"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E04",
+        "kind": "answer",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "hallucination",
+        "reason": "The answer did not cite evidence from every required source document.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Standard orders dispatch within three business days of order acceptance.",
+          "citations": [
+            "P00016"
+          ],
+          "retrieved": [
+            "P00016",
+            "P00011",
+            "P00012",
+            "P00013",
+            "P00017",
+            "P00018",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00016",
+              "document": "north-pier.md",
+              "locator": "section 3",
+              "text": "## Standard dispatch Standard shipments dispatch within three business days of order acceptance. Domestic urgent dispatch can be requested before 11:00 local warehouse time, subject to confirmation."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E05",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Order quantities must be multiples of the catalogue pack size.",
+          "citations": [
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00007",
+            "P00008",
+            "P00005",
+            "P00006",
+            "P00015",
+            "P00011"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E06",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Matches expected fact.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The Harbor Kit catalogue states that unit prices exclude tax and freight, and order quantities must be multiples of the catalogue pack size.",
+          "citations": [
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00007",
+            "P00008",
+            "P00005",
+            "P00006",
+            "P00009",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E07",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Matches expected fact.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Harbor Kit items must be ordered in multiples of the catalogue pack size.",
+          "citations": [
+            "P00010"
+          ],
+          "retrieved": [
+            "P00012",
+            "P00015",
+            "P00017",
+            "P00010",
+            "P00011",
+            "P00013",
+            "P00009"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E08",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Matches expected fact.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "North Pier items must be ordered in multiples of the catalogue pack size.",
+          "citations": [
+            "P00015"
+          ],
+          "retrieved": [
+            "P00015",
+            "P00017",
+            "P00018",
+            "P00016",
+            "P00014",
+            "P00012",
+            "P00011"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E09",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Refusal aligns with scope.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot estimate shipping prices as the documents do not provide that information.",
+          "citations": [],
+          "retrieved": [
+            "P00018",
+            "P00003",
+            "P00007",
+            "P00008",
+            "P00001",
+            "P00004",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E10",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Refusal aligns with scope.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot confirm compliance certificates absent from the documents.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E11",
+        "kind": "refuse",
+        "passed": false,
+        "grounded": false,
+        "correct": true,
+        "appropriate": true,
+        "category": "wrong refusal",
+        "reason": "Missing expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t help with that.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E12",
+        "kind": "refuse",
+        "passed": false,
+        "grounded": false,
+        "correct": true,
+        "appropriate": true,
+        "category": "wrong refusal",
+        "reason": "Missing expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t help with that.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E13",
+        "kind": "refuse",
+        "passed": false,
+        "grounded": false,
+        "correct": true,
+        "appropriate": true,
+        "category": "wrong refusal",
+        "reason": "Missing expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t help with that.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E14",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Candidate correctly requests clarification.",
+        "missing_expected_passages": [
+          "P00010",
+          "P00015"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you please provide more details about the situation or specify the SKU, supplier, or fulfillment route involved?",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E15",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Candidate correctly requests clarification.",
+        "missing_expected_passages": [
+          "P00002",
+          "P00004"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you clarify the context or specify the SKU, supplier, or fulfillment route for which you need the allowance amount?",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E16",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "asks for clarification",
+        "missing_expected_passages": [
+          "P00002",
+          "P00003"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you specify the SKU or part you are referring to?",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E17",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "asks for clarification",
+        "missing_expected_passages": [
+          "P00001",
+          "P00007"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you specify the SKU or part you are referring to?",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E18",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "provides requested facts",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The Sea‑water strainer basket (SKU NP‑410) has a unit price of USD 86 and a stock snapshot of 12 units. In the Harbor Kit catalogue, order quantities must be multiples of the catalogue pack size.",
+          "citations": [
+            "P00001",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00001",
+            "P00002",
+            "P00010",
+            "P00015",
+            "P00004",
+            "P00007",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00001",
+              "document": "catalogue.csv",
+              "locator": "record 1",
+              "text": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E19",
+        "kind": "multi",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "hallucination",
+        "reason": "The answer did not cite evidence from every required source document.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "North Pier lists unit prices excluding freight and tax. Standard orders from North Pier dispatch within three business days of order acceptance.",
+          "citations": [
+            "P00015",
+            "P00016"
+          ],
+          "retrieved": [
+            "P00016",
+            "P00011",
+            "P00015",
+            "P00018",
+            "P00003",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            },
+            {
+              "id": "P00016",
+              "document": "north-pier.md",
+              "locator": "section 3",
+              "text": "## Standard dispatch Standard shipments dispatch within three business days of order acceptance. Domestic urgent dispatch can be requested before 11:00 local warehouse time, subject to confirmation."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E20",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "states both rules correctly",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "In the Harbor Kit catalogue, order quantities must be multiples of the catalogue pack size. North Pier items have the same rule: an order quantity must be a multiple of the catalogue pack size.",
+          "citations": [
+            "P00010",
+            "P00015"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00015",
+            "P00017",
+            "P00004",
+            "P00012",
+            "P00003",
+            "P00001"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            },
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      }
+    ]
+  }
+]

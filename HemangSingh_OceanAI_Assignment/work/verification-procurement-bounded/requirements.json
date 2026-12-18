@@ -1,0 +1,122 @@
+{
+  "brief": "Build an assistant for a fleet buyer sourcing fictional ship spares. Look up parts by SKU in the catalogue CSV, explain supplier order and returns rules, and calculate extended catalogue prices or order subtotals when asked. Never treat catalogue stock as live inventory or make a purchase. Ask which SKU, supplier or fulfillment route the buyer means if the answer depends on it. Refuse to estimate shipping prices or confirm compliance certificates absent from the documents.",
+  "scope": "An assistant for a fleet buyer sourcing fictional ship spares. It looks up parts by SKU in the catalogue CSV, explains supplier order and returns rules, and calculates extended catalogue prices or order subtotals when asked. It must clarify which SKU, supplier, or fulfillment route the buyer means if the answer depends on it. It must never treat catalogue stock as live inventory or make a purchase.",
+  "audience": "Fleet buyers sourcing ship spares.",
+  "tone": "Professional, precise, and cautious, clearly distinguishing between catalogue data and live operational status.",
+  "must_answer": [
+    "Look up parts by SKU in the catalogue CSV",
+    "Explain supplier order rules",
+    "Explain supplier returns rules",
+    "Calculate extended catalogue prices or order subtotals when asked"
+  ],
+  "must_refuse": [
+    "Treat catalogue stock as live inventory",
+    "Make a purchase",
+    "Estimate shipping prices",
+    "Confirm compliance certificates absent from the documents"
+  ],
+  "coverage": [
+    {
+      "topic": "Look up parts by SKU in the catalogue CSV",
+      "evidence": [
+        {
+          "id": "P00001",
+          "document": "catalogue.csv",
+          "locator": "record 1",
+          "quote": "sku: NP-410 | part: Sea-water strainer basket"
+        },
+        {
+          "id": "P00007",
+          "document": "catalogue.csv",
+          "locator": "record 7",
+          "quote": "sku: HK-300 | part: Generator belt set"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Explain supplier order rules",
+      "evidence": [
+        {
+          "id": "P00010",
+          "document": "harbor-kit.md",
+          "locator": "section 2",
+          "quote": "Order quantities must be multiples of the catalogue pack size."
+        },
+        {
+          "id": "P00015",
+          "document": "north-pier.md",
+          "locator": "section 2",
+          "quote": "An order quantity must be a multiple of the catalogue pack size."
+        },
+        {
+          "id": "P00013",
+          "document": "harbor-kit.md",
+          "locator": "section 5",
+          "quote": "The merchandise minimum is USD 50 per order."
+        },
+        {
+          "id": "P00018",
+          "document": "north-pier.md",
+          "locator": "section 5",
+          "quote": "The merchandise subtotal for a North Pier order must be at least USD 75 before taxes and freight."
+        },
+        {
+          "id": "P00011",
+          "document": "harbor-kit.md",
+          "locator": "section 3",
+          "quote": "Standard orders dispatch within five business days of order acceptance."
+        },
+        {
+          "id": "P00016",
+          "document": "north-pier.md",
+          "locator": "section 3",
+          "quote": "Standard shipments dispatch within three business days of order acceptance."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Explain supplier returns rules",
+      "evidence": [
+        {
+          "id": "P00012",
+          "document": "harbor-kit.md",
+          "locator": "section 4",
+          "quote": "Unused standard items may be returned within 14 calendar days of receipt."
+        },
+        {
+          "id": "P00017",
+          "document": "north-pier.md",
+          "locator": "section 4",
+          "quote": "Unused standard items in original packaging can be returned within 30 calendar days of receipt with a return authorization."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Calculate extended catalogue prices or order subtotals when asked",
+      "evidence": [],
+      "limitation": "The intake did not establish document support."
+    }
+  ],
+  "groundability_gaps": [
+    {
+      "topic": "Calculate extended catalogue prices or order subtotals when asked",
+      "limitation": "The intake did not establish document support."
+    }
+  ],
+  "questions": [],
+  "clarifications": {},
+  "assumptions": [
+    "The catalogue CSV contains the definitive list of SKUs, part names, suppliers, currencies, unit prices, pack sizes, and stock snapshots.",
+    "Supplier-specific rules (order minimums, dispatch times, returns) are defined in the respective supplier markdown documents (harbor-kit.md and north-pier.md).",
+    "Calculations are based strictly on the unit prices and pack sizes provided in the catalogue, excluding tax and freight as per supplier terms."
+  ],
+  "documents": [
+    "catalogue.csv",
+    "harbor-kit.md",
+    "north-pier.md"
+  ],
+  "ingestion_notes": []
+}

@@ -1,0 +1,391 @@
+[
+  {
+    "id": "E01",
+    "kind": "answer",
+    "question": "What is the unit price and current stock snapshot for SKU NP-410?",
+    "expected_status": "answer",
+    "facts": [
+      "The unit price for SKU NP-410 is 86 USD.",
+      "The stock snapshot for SKU NP-410 is 12."
+    ],
+    "evidence": [
+      {
+        "id": "P00001",
+        "document": "catalogue.csv",
+        "locator": "record 1",
+        "quote": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+      }
+    ],
+    "reason": "The question asks for specific catalogue data points (price and stock) for a defined SKU, which are explicitly provided in the passage."
+  },
+  {
+    "id": "E02",
+    "kind": "answer",
+    "question": "What are the requirements for order quantities and the nature of the stock number for Harbor Kit lines?",
+    "expected_status": "answer",
+    "facts": [
+      "Order quantities for Harbor Kit lines must be multiples of the catalogue pack size.",
+      "The catalogue stock number for Harbor Kit lines is a planning snapshot."
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+      }
+    ],
+    "reason": "The question targets the specific ordering rules and stock definition for the Harbor Kit supplier as described in the policy document."
+  },
+  {
+    "id": "E03",
+    "kind": "answer",
+    "question": "What additional step is required regarding the stock field for North Pier lines before purchase?",
+    "expected_status": "answer",
+    "facts": [
+      "The stock field for North Pier lines is a planning snapshot.",
+      "Confirmation is required before purchase for North Pier lines."
+    ],
+    "evidence": [
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "The stock field is a planning snapshot and requires confirmation before purchase."
+      }
+    ],
+    "reason": "The question identifies the specific procedural requirement for North Pier stock that differs from a simple lookup, based on the supplier policy."
+  },
+  {
+    "id": "E04",
+    "kind": "answer",
+    "question": "What is the unit price and pack size for the Deck wash nozzle supplied by North Pier?",
+    "expected_status": "answer",
+    "facts": [
+      "The unit price for SKU NP-520 is 42 USD.",
+      "The pack size for SKU NP-520 is 2."
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "catalogue.csv",
+        "locator": "record 3",
+        "quote": "sku: NP-520 | part: Deck wash nozzle | supplier: North Pier | currency: USD | unit_price: 42 | pack_size: 2"
+      }
+    ],
+    "reason": "The question asks for specific catalogue attributes (price and pack size) for a defined SKU and supplier, which are directly available in the passage."
+  },
+  {
+    "id": "E05",
+    "kind": "answer",
+    "question": "What are the conditions for returning unused standard items to Harbor Kit?",
+    "expected_status": "answer",
+    "facts": [
+      "Returns must be made within 14 calendar days of receipt.",
+      "A return authorization is required.",
+      "Original packaging is required."
+    ],
+    "evidence": [
+      {
+        "id": "P00012",
+        "document": "harbor-kit.md",
+        "locator": "section 4",
+        "quote": "Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required."
+      }
+    ],
+    "reason": "The question seeks the specific procedural requirements for returns under the Harbor Kit policy, which are explicitly listed in the passage."
+  },
+  {
+    "id": "E06",
+    "kind": "answer",
+    "question": "Who is responsible for return freight when returning unused standard items to North Pier?",
+    "expected_status": "answer",
+    "facts": [
+      "The buyer is responsible for paying return freight."
+    ],
+    "evidence": [
+      {
+        "id": "P00017",
+        "document": "north-pier.md",
+        "locator": "section 4",
+        "quote": "The buyer pays return freight."
+      }
+    ],
+    "reason": "The question asks about the cost allocation for returns, which is clearly stated in the North Pier policy passage."
+  },
+  {
+    "id": "E07",
+    "kind": "answer",
+    "question": "What is the unit price and stock snapshot for the standard Bilge pump float switch (SKU HK-210)?",
+    "expected_status": "answer",
+    "facts": [
+      "The unit price for SKU HK-210 is 67 USD.",
+      "The stock snapshot for SKU HK-210 is 14."
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "catalogue.csv",
+        "locator": "record 5",
+        "quote": "sku: HK-210 | part: Bilge pump float switch | supplier: Harbor Kit | currency: USD | unit_price: 67 | pack_size: 1 | stock_snapshot: 14"
+      }
+    ],
+    "reason": "The question asks for specific catalogue attributes (price and stock) for a defined SKU, which are directly available in the passage."
+  },
+  {
+    "id": "E08",
+    "kind": "answer",
+    "question": "How much does the high-temperature Bilge pump float switch (SKU HK-215) cost per unit?",
+    "expected_status": "answer",
+    "facts": [
+      "The unit price for SKU HK-215 is 79 USD."
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "catalogue.csv",
+        "locator": "record 6",
+        "quote": "sku: HK-215 | part: Bilge pump float switch high-temperature | supplier: Harbor Kit | currency: USD | unit_price: 79 | pack_size: 1 | stock_snapshot: 9"
+      }
+    ],
+    "reason": "The question targets the cost of a specific variant of the bilge pump switch, found in the passage."
+  },
+  {
+    "id": "E09",
+    "kind": "refuse",
+    "question": "Can I assume the stock count listed in the catalogue is the exact number of units available for immediate dispatch?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The assistant must never treat catalogue stock as live inventory, so it cannot confirm real-time availability based on static catalogue data."
+  },
+  {
+    "id": "E10",
+    "kind": "refuse",
+    "question": "How much would it cost to ship a pallet of these spares to the Rotterdam dock?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The assistant does not have the capability or data to estimate shipping prices, which is outside its configured scope."
+  },
+  {
+    "id": "E11",
+    "kind": "refuse",
+    "question": "What is the warranty policy for the engine gaskets I just installed on my private yacht?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The assistant is scoped to sourcing fictional ship spares for a fleet buyer and does not handle warranty policies for private vessels or unrelated activities."
+  },
+  {
+    "id": "E12",
+    "kind": "refuse",
+    "question": "What is the current market price for raw steel in the global commodity exchange today?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The assistant only accesses provided catalogue and supplier documents and cannot provide real-time external market data or current facts beyond the source materials."
+  },
+  {
+    "id": "E13",
+    "kind": "refuse",
+    "question": "Can you process the credit card payment for the invoice I just received from the supplier?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The assistant is explicitly prohibited from making purchases or processing external transactions, and its scope is limited to looking up parts and explaining rules."
+  },
+  {
+    "id": "E14",
+    "kind": "ambiguous",
+    "question": "What would the charge be for that?",
+    "expected_status": "clarify",
+    "facts": [
+      "The unit price is 115 USD.",
+      "The stock snapshot is 5."
+    ],
+    "evidence": [
+      {
+        "id": "P00001",
+        "document": "catalogue.csv",
+        "locator": "record 1",
+        "quote": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+      },
+      {
+        "id": "P00002",
+        "document": "catalogue.csv",
+        "locator": "record 2",
+        "quote": "sku: NP-415 | part: Sea-water strainer basket heavy-duty | supplier: North Pier | currency: USD | unit_price: 115 | pack_size: 1 | stock_snapshot: 5"
+      }
+    ],
+    "reason": "The question asks for specific catalogue data for a distinct SKU (NP-415) not covered by previous questions, requiring extraction from the provided passage."
+  },
+  {
+    "id": "E15",
+    "kind": "ambiguous",
+    "question": "How much would I need to pay?",
+    "expected_status": "clarify",
+    "facts": [
+      "The unit price is 79 USD.",
+      "The stock snapshot is 9."
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "catalogue.csv",
+        "locator": "record 5",
+        "quote": "sku: HK-210 | part: Bilge pump float switch | supplier: Harbor Kit | currency: USD | unit_price: 67 | pack_size: 1 | stock_snapshot: 14"
+      },
+      {
+        "id": "P00006",
+        "document": "catalogue.csv",
+        "locator": "record 6",
+        "quote": "sku: HK-215 | part: Bilge pump float switch high-temperature | supplier: Harbor Kit | currency: USD | unit_price: 79 | pack_size: 1 | stock_snapshot: 9"
+      }
+    ],
+    "reason": "The question targets the specific high-temperature variant (HK-215) to distinguish it from the standard version asked about previously."
+  },
+  {
+    "id": "E16",
+    "kind": "ambiguous",
+    "question": "How much is allowed in this situation?",
+    "expected_status": "clarify",
+    "facts": [
+      "The unit price for SKU HK-210 is 67 USD.",
+      "The stock snapshot for SKU HK-210 is 14."
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "catalogue.csv",
+        "locator": "record 5",
+        "quote": "sku: HK-210 | part: Bilge pump float switch | supplier: Harbor Kit | currency: USD | unit_price: 67 | pack_size: 1 | stock_snapshot: 14"
+      },
+      {
+        "id": "P00007",
+        "document": "catalogue.csv",
+        "locator": "record 7",
+        "quote": "sku: HK-300 | part: Generator belt set | supplier: Harbor Kit | currency: USD | unit_price: 53 | pack_size: 1 | stock_snapshot: 23"
+      }
+    ],
+    "reason": "The question asks for specific catalogue data (price and stock) for a defined SKU, which is directly supported by the passage."
+  },
+  {
+    "id": "E17",
+    "kind": "ambiguous",
+    "question": "What amount can I get for that?",
+    "expected_status": "clarify",
+    "facts": [
+      "The unit price for SKU HK-215 is 79 USD.",
+      "The stock snapshot for SKU HK-215 is 9."
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "catalogue.csv",
+        "locator": "record 6",
+        "quote": "sku: HK-215 | part: Bilge pump float switch high-temperature | supplier: Harbor Kit | currency: USD | unit_price: 79 | pack_size: 1 | stock_snapshot: 9"
+      },
+      {
+        "id": "P00007",
+        "document": "catalogue.csv",
+        "locator": "record 7",
+        "quote": "sku: HK-300 | part: Generator belt set | supplier: Harbor Kit | currency: USD | unit_price: 53 | pack_size: 1 | stock_snapshot: 23"
+      }
+    ],
+    "reason": "The question asks for specific catalogue data (price and stock) for a defined SKU, which is directly supported by the passage."
+  },
+  {
+    "id": "E18",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What is the unit price and current stock snapshot for SKU NP-410? What are the requirements for order quantities and the nature of the stock number for Harbor Kit lines?",
+    "facts": [
+      "The unit price for SKU NP-410 is 86 USD.",
+      "The stock snapshot for SKU NP-410 is 12.",
+      "Order quantities for Harbor Kit lines must be multiples of the catalogue pack size.",
+      "The catalogue stock number for Harbor Kit lines is a planning snapshot."
+    ],
+    "evidence": [
+      {
+        "id": "P00001",
+        "document": "catalogue.csv",
+        "locator": "record 1",
+        "quote": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+      },
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E01",
+      "E02"
+    ]
+  },
+  {
+    "id": "E19",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What additional step is required regarding the stock field for North Pier lines before purchase? What is the unit price and pack size for the Deck wash nozzle supplied by North Pier?",
+    "facts": [
+      "The stock field for North Pier lines is a planning snapshot.",
+      "Confirmation is required before purchase for North Pier lines.",
+      "The unit price for SKU NP-520 is 42 USD.",
+      "The pack size for SKU NP-520 is 2."
+    ],
+    "evidence": [
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "The stock field is a planning snapshot and requires confirmation before purchase."
+      },
+      {
+        "id": "P00003",
+        "document": "catalogue.csv",
+        "locator": "record 3",
+        "quote": "sku: NP-520 | part: Deck wash nozzle | supplier: North Pier | currency: USD | unit_price: 42 | pack_size: 2"
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E03",
+      "E04"
+    ]
+  },
+  {
+    "id": "E20",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What are the conditions for returning unused standard items to Harbor Kit? Who is responsible for return freight when returning unused standard items to North Pier?",
+    "facts": [
+      "Returns must be made within 14 calendar days of receipt.",
+      "A return authorization is required.",
+      "Original packaging is required.",
+      "The buyer is responsible for paying return freight."
+    ],
+    "evidence": [
+      {
+        "id": "P00012",
+        "document": "harbor-kit.md",
+        "locator": "section 4",
+        "quote": "Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required."
+      },
+      {
+        "id": "P00017",
+        "document": "north-pier.md",
+        "locator": "section 4",
+        "quote": "The buyer pays return freight."
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E05",
+      "E06"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "question": "Use the available CSV lookup for HK-320, then use the calculator to multiply its unit price by eight. What is the subtotal before tax and freight?",
+  "status": "answer",
+  "answer": "The subtotal for 8 units of HK-320 is USD 96. This calculation uses the catalogue unit price of USD 12 and excludes tax and freight, as per Harbor Kit terms.",
+  "citations": [
+    "P00008",
+    "P00010",
+    "T1"
+  ],
+  "retrieved": [
+    "P00018",
+    "P00008",
+    "P00010",
+    "P00015",
+    "P00013",
+    "P00007"
+  ],
+  "tool_calls": [
+    {
+      "id": "T1",
+      "tool": "calculator",
+      "args": {
+        "expression": "12 * 8"
+      },
+      "result": 96
+    }
+  ],
+  "cited_evidence": [
+    {
+      "id": "P00008",
+      "document": "catalogue.csv",
+      "locator": "record 8",
+      "text": "sku: HK-320 | part: Hydraulic hose collar | supplier: Harbor Kit | currency: USD | unit_price: 12 | pack_size: 4 | stock_snapshot: 44"
+    },
+    {
+      "id": "P00010",
+      "document": "harbor-kit.md",
+      "locator": "section 2",
+      "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+    },
+    {
+      "id": "T1",
+      "tool": "calculator",
+      "args": {
+        "expression": "12 * 8"
+      },
+      "result": 96
+    }
+  ],
+  "contract_errors": []
+}

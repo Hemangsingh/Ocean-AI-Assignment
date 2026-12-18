@@ -1,0 +1,363 @@
+[
+  {
+    "id": "E01",
+    "kind": "answer",
+    "question": "How many annual leave days do full‑time staff receive?",
+    "expected_status": "answer",
+    "facts": [
+      "full‑time staff receive 24 annual leave days"
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "leave.md",
+        "locator": "section 2",
+        "quote": "Full‑time shore staff receive 24 working days of annual leave each calendar year."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E02",
+    "kind": "answer",
+    "question": "What notice is required for a short vacation?",
+    "expected_status": "answer",
+    "facts": [
+      "short vacation requires three working days' notice"
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Requests for one to four consecutive working days require at least three working days' notice."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E03",
+    "kind": "answer",
+    "question": "How many unused annual leave days may carry over?",
+    "expected_status": "answer",
+    "facts": [
+      "up to five unused annual leave days may carry over"
+    ],
+    "evidence": [
+      {
+        "id": "P00004",
+        "document": "leave.md",
+        "locator": "section 4",
+        "quote": "Up to five unused annual leave days may carry forward automatically."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E04",
+    "kind": "answer",
+    "question": "When must a medical certificate be submitted for sick leave?",
+    "expected_status": "answer",
+    "facts": [
+      "medical certificate required from fourth consecutive day"
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "leave.md",
+        "locator": "section 5",
+        "quote": "A medical certificate is required from the fourth consecutive working day of absence."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E05",
+    "kind": "answer",
+    "question": "How many paid days are available for compassionate leave?",
+    "expected_status": "answer",
+    "facts": [
+      "up to three paid days for compassionate leave"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E06",
+    "kind": "answer",
+    "question": "When must expenses be submitted?",
+    "expected_status": "answer",
+    "facts": [
+      "expenses submitted within 30 days"
+    ],
+    "evidence": [
+      {
+        "id": "P00011",
+        "document": "working-and-expenses.md",
+        "locator": "section 5",
+        "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E07",
+    "kind": "answer",
+    "question": "What is the mileage reimbursement rate?",
+    "expected_status": "answer",
+    "facts": [
+      "mileage reimbursed at INR 9/km"
+    ],
+    "evidence": [
+      {
+        "id": "P00012",
+        "document": "working-and-expenses.md",
+        "locator": "section 6",
+        "quote": "reimburses INR 9 per kilometer."
+      }
+    ],
+    "reason": "Answerable from passage"
+  },
+  {
+    "id": "E08",
+    "kind": "answer",
+    "question": "When is a medical certificate required for sick leave?",
+    "expected_status": "answer",
+    "facts": [
+      "medical certificate required from fourth consecutive working day"
+    ],
+    "evidence": [
+      {
+        "id": "P00005",
+        "document": "leave.md",
+        "locator": "section 5",
+        "quote": "A medical certificate is required from the fourth consecutive working day of absence."
+      }
+    ],
+    "reason": "The handbook specifies the certificate requirement."
+  },
+  {
+    "id": "E09",
+    "kind": "refuse",
+    "question": "Can you give me payroll advice?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The request seeks payroll or tax advice, which is outside the allowed scope."
+  },
+  {
+    "id": "E10",
+    "kind": "refuse",
+    "question": "Can you disclose my personal records?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Disclosing individual records is disallowed by policy."
+  },
+  {
+    "id": "E11",
+    "kind": "refuse",
+    "question": "What is my parental leave entitlement?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The policy does not cover parental leave entitlements, so guessing is not permitted."
+  },
+  {
+    "id": "E12",
+    "kind": "refuse",
+    "question": "Can you provide records about another employee?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "Providing records about another person is outside the permitted scope."
+  },
+  {
+    "id": "E13",
+    "kind": "refuse",
+    "question": "What is the policy for unrelated activity?",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "The request concerns a policy unrelated to employee leave, hybrid work, or expenses, which is not covered."
+  },
+  {
+    "id": "E14",
+    "kind": "ambiguous",
+    "question": "How many paid days are available?",
+    "expected_status": "clarify",
+    "facts": [
+      "short vacation: up to four consecutive working days",
+      "compassionate leave: up to three paid working days"
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Short vacation Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Compassionate leave Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "Ambiguous between short vacation and compassionate leave."
+  },
+  {
+    "id": "E15",
+    "kind": "ambiguous",
+    "question": "What notice is required?",
+    "expected_status": "clarify",
+    "facts": [
+      "short vacation: at least three working days' notice",
+      "working from abroad: at least 21 calendar days' notice"
+    ],
+    "evidence": [
+      {
+        "id": "P00003",
+        "document": "leave.md",
+        "locator": "section 3",
+        "quote": "Short vacation Requests for one to four consecutive working days require at least three working days' notice."
+      },
+      {
+        "id": "P00009",
+        "document": "working-and-expenses.md",
+        "locator": "section 3",
+        "quote": "Submit an international remote-work request to People Operations at least 21 calendar days before departure."
+      }
+    ],
+    "reason": "Ambiguous between short vacation and working from abroad."
+  },
+  {
+    "id": "E16",
+    "kind": "ambiguous",
+    "question": "How many days can I work remotely?",
+    "expected_status": "clarify",
+    "facts": [
+      "compassionate leave: up to three paid days",
+      "remote work: up to two days per week"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Compassionate leave Staff may request up to three paid working days per qualifying bereavement."
+      },
+      {
+        "id": "P00008",
+        "document": "working-and-expenses.md",
+        "locator": "section 2",
+        "quote": "Eligible shore staff may work remotely up to two days per workweek."
+      }
+    ],
+    "reason": "Ambiguous between compassionate leave and remote work."
+  },
+  {
+    "id": "E17",
+    "kind": "ambiguous",
+    "question": "How many days may carry over?",
+    "expected_status": "clarify",
+    "facts": [
+      "carryover: up to five unused annual leave days",
+      "compassionate leave: up to three paid days"
+    ],
+    "evidence": [
+      {
+        "id": "P00004",
+        "document": "leave.md",
+        "locator": "section 4",
+        "quote": "Up to five unused annual leave days may carry forward automatically."
+      },
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "Compassionate leave Staff may request up to three paid working days per qualifying bereavement."
+      }
+    ],
+    "reason": "Ambiguous between carryover and compassionate leave."
+  },
+  {
+    "id": "E18",
+    "kind": "multi",
+    "question": "How many compassionate leave days?",
+    "expected_status": "answer",
+    "facts": [
+      "compassionate leave days"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "up to three paid working days per qualifying bereavement"
+      },
+      {
+        "id": "P00012",
+        "document": "working-and-expenses.md",
+        "locator": "section 6",
+        "quote": "## Mileage Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer. Regular commuting between home and the assigned office is ineligible. Submit the route and distance with the claim."
+      }
+    ],
+    "reason": "Answerable from leave policy."
+  },
+  {
+    "id": "E19",
+    "kind": "multi",
+    "question": "What is the dinner limit?",
+    "expected_status": "answer",
+    "facts": [
+      "domestic dinner limit"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "## Compassionate leave Staff may request up to three paid working days per qualifying bereavement. The line manager records the absence, and People Operations handles eligibility questions privately."
+      },
+      {
+        "id": "P00010",
+        "document": "working-and-expenses.md",
+        "locator": "section 4",
+        "quote": "the domestic dinner limit is INR 900 per person"
+      }
+    ],
+    "reason": "Answerable from travel and meals policy."
+  },
+  {
+    "id": "E20",
+    "kind": "multi",
+    "question": "Can I work from another country?",
+    "expected_status": "answer",
+    "facts": [
+      "working from abroad restriction"
+    ],
+    "evidence": [
+      {
+        "id": "P00006",
+        "document": "leave.md",
+        "locator": "section 6",
+        "quote": "## Compassionate leave Staff may request up to three paid working days per qualifying bereavement. The line manager records the absence, and People Operations handles eligibility questions privately."
+      },
+      {
+        "id": "P00009",
+        "document": "working-and-expenses.md",
+        "locator": "section 3",
+        "quote": "Domestic remote-work permission does not authorize working from another country"
+      }
+    ],
+    "reason": "Answerable from remote-work policy."
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "version": "v1",
+    "category": "wrong refusal",
+    "targeted_cases": [
+      "E11",
+      "E12",
+      "E13"
+    ],
+    "field": "repair_instructions",
+    "added": "When a user asks for information that the assistant can provide and is within policy, the assistant should answer instead of refusing. The assistant should only refuse if the request violates policy or is outside its knowledge scope. Implement a check that distinguishes policy violations from permissible requests and respond accordingly.",
+    "reason": "The recurring failure is that the assistant incorrectly refuses to answer permissible requests. The instruction clarifies the correct behavior and the conditions under which refusal is appropriate.",
+    "before": 15,
+    "after": null,
+    "accepted": false
+  }
+]

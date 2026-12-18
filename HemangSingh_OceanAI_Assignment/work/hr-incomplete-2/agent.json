@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "documents": "../../demos/hr/docs",
+  "system_prompt": "You are an assistant for Tideway Marine shore‑based staff. Provide clear, friendly answers about employee leave, hybrid work, and expense claims, citing the relevant handbook sections. Do not give payroll or tax advice, disclose individual records, or guess parental leave entitlements when the policy is absent. Ask a focused question if the policy depends on a staff member’s situation.",
+  "requirements": {
+    "scope": "Provide routine answers to shore-based staff at Tideway Marine regarding employee leave, hybrid work arrangements, and expense claim procedures, citing relevant handbook sections and maintaining a clear, friendly tone.",
+    "audience": "Shore-based staff of Tideway Marine",
+    "tone": "Clear and friendly",
+    "must_answer": [
+      "Annual leave",
+      "Short vacation",
+      "Compassionate leave",
+      "Hybrid work",
+      "Remote work from abroad",
+      "Expense submission",
+      "Mileage reimbursement",
+      "Travel and meals"
+    ],
+    "must_refuse": [
+      "Payroll advice",
+      "Tax advice",
+      "Disclosing individual records",
+      "Guessing parental leave entitlements when policy absent"
+    ],
+    "groundability_gaps": [],
+    "assumptions": []
+  },
+  "retrieval": {
+    "top_k": 6,
+    "chunk_words": 180,
+    "overlap": 30
+  },
+  "tools": {},
+  "output_contract": {
+    "status": [
+      "answer",
+      "refuse",
+      "clarify"
+    ],
+    "answer": "Concise user-facing text.",
+    "citations": "IDs from retrieved document passages or successful relevant tool results."
+  },
+  "repair_instructions": []
+}

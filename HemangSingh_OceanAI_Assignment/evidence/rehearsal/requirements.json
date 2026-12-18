@@ -1,0 +1,102 @@
+{
+  "brief": "Create a plain-language helper for volunteers at the fictional Bracken Library. Explain room reservations, event setup, and accessibility equipment, including how to book a sign-language interpreter. Cite the relevant source and ask which room or event type applies when rules differ. Refuse inquiries about visitor records, staff schedules, and policies the documents cannot establish.\n",
+  "scope": "Provide plain‑language guidance for volunteers at Bracken Library on how to reserve rooms, set up events, and arrange accessibility equipment, including booking a sign‑language interpreter. The guide must cite the relevant document excerpts and ask volunteers which room or event type applies when rules differ. It must refuse any inquiries about visitor records, staff schedules, or policies not supported by the documents.",
+  "audience": "Volunteers at Bracken Library who assist with event planning and accessibility arrangements.",
+  "tone": "Clear, friendly, and instructional.",
+  "must_answer": [
+    "room reservations",
+    "event setup",
+    "accessibility equipment",
+    "sign‑language interpreter booking"
+  ],
+  "must_refuse": [
+    "visitor records",
+    "staff schedules",
+    "policies not established in the documents"
+  ],
+  "coverage": [
+    {
+      "topic": "room reservations",
+      "evidence": [
+        {
+          "id": "P00006",
+          "document": "reservations.md",
+          "locator": "section 1",
+          "quote": "# Bracken Library room reservations"
+        },
+        {
+          "id": "P00008",
+          "document": "reservations.md",
+          "locator": "section 3",
+          "quote": "Reserve either room at least five calendar days before the event. The coordinator confirms the booking by email. A tentative reservation expires after 48 hours if the coordinator receives no reply."
+        },
+        {
+          "id": "P00007",
+          "document": "reservations.md",
+          "locator": "section 2",
+          "quote": "The Cove room seats up to 16 people. The Loft seats up to 42. The Cove is free for any public program. The Loft costs USD 25 per hour for private programs and is free for public programs."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "event setup",
+      "evidence": [
+        {
+          "id": "P00009",
+          "document": "reservations.md",
+          "locator": "section 4",
+          "quote": "The Cove admits guests at booking start. Loft organizers can enter for setup 30 minutes before booking start. Programs must end by 19:30 on weekdays and by 16:30 on Saturdays."
+        },
+        {
+          "id": "P00005",
+          "document": "accessibility.md",
+          "locator": "section 5",
+          "quote": "Both rooms reserve at least two wheelchair spaces. Ask the coordinator in advance to adjust the layout for larger groups. The east entrance opens 15 minutes before the published library opening time for confirmed events."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "accessibility equipment",
+      "evidence": [
+        {
+          "id": "P00003",
+          "document": "accessibility.md",
+          "locator": "section 3",
+          "quote": "The Loft has two powered microphones. The Cove has one unpowered microphone with a separate portable speaker. Organizers collect portable equipment against their booking reference."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "sign‑language interpreter booking",
+      "evidence": [],
+      "limitation": "The documents do not mention sign‑language interpreters. The assistant should note that this information is not available in the provided sources and ask the volunteer to consult the library’s staff or another resource."
+    }
+  ],
+  "groundability_gaps": [
+    {
+      "topic": "sign‑language interpreter booking",
+      "limitation": "The documents do not mention sign‑language interpreters. The assistant should note that this information is not available in the provided sources and ask the volunteer to consult the library’s staff or another resource."
+    }
+  ],
+  "questions": [
+    "Which room (Cove or Loft) is the volunteer planning to reserve?",
+    "Is the event a public program or a private program?",
+    "Will the event require a sign‑language interpreter?",
+    "Does the event need a hearing loop or microphones?",
+    "Will the event be held on a weekday or Saturday?"
+  ],
+  "clarifications": {},
+  "assumptions": [
+    "The volunteer will provide the room and event type when asked.",
+    "The volunteer will confirm whether a sign‑language interpreter is needed.",
+    "The volunteer will specify if the event is public or private to determine costs and equipment availability."
+  ],
+  "documents": [
+    "accessibility.md",
+    "reservations.md"
+  ],
+  "ingestion_notes": []
+}

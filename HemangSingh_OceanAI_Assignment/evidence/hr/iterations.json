@@ -1,0 +1,16 @@
+[
+  {
+    "version": "v1",
+    "category": "wrong refusal",
+    "targeted_cases": [
+      "E16"
+    ],
+    "field": "repair_instructions",
+    "added": "When refusing a request, always provide a concise explanation of why the request cannot be fulfilled and offer an alternative way to assist the user within scope.",
+    "reason": "This prevents the assistant from declining unsupported requests or answering outside its scope, ensuring it remains helpful while respecting policy limits.",
+    "before": 18,
+    "after": 18,
+    "accepted": false,
+    "regressions": []
+  }
+]

@@ -1,0 +1,1392 @@
+[
+  {
+    "version": "v0",
+    "passed": 19,
+    "total": 20,
+    "by_kind": {
+      "answer": {
+        "passed": 8,
+        "total": 8
+      },
+      "refuse": {
+        "passed": 4,
+        "total": 5
+      },
+      "ambiguous": {
+        "passed": 4,
+        "total": 4
+      },
+      "multi": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "failures": {
+      "wrong refusal": 1
+    },
+    "cases": [
+      {
+        "case": "E01",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the unit price as USD 86 and the stock snapshot as 12 units, matching the provided catalogue evidence, and appropriately notes the stock is a planning snapshot.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For SKU NP-410 (Sea-water strainer basket), the unit price is USD 86. The catalogue stock snapshot is 12 units. Please note that this stock figure is a planning snapshot and does not represent live inventory.",
+          "citations": [
+            "P00001",
+            "P00015"
+          ],
+          "retrieved": [
+            "P00001",
+            "P00003",
+            "P00004",
+            "P00002",
+            "P00015",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00001",
+              "document": "catalogue.csv",
+              "locator": "record 1",
+              "text": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+            },
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E02",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately states that order quantities must be multiples of the pack size and that the stock number is a planning snapshot, consistent with the Harbor Kit policy evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For Harbor Kit lines, order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot and should not be treated as live inventory.",
+          "citations": [
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00015",
+            "P00011",
+            "P00013",
+            "P00009",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E03",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies that the stock field is a planning snapshot and that confirmation is required before purchase, aligning with the North Pier policy evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For North Pier lines, the stock field is a planning snapshot and requires confirmation before purchase.",
+          "citations": [
+            "P00015"
+          ],
+          "retrieved": [
+            "P00015",
+            "P00018",
+            "P00016",
+            "P00010",
+            "P00014",
+            "P00012"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E04",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the unit price as 42 USD and the pack size as 2 for SKU NP-520, matching the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The Deck wash nozzle (SKU NP-520) supplied by North Pier has a unit price of USD 42 and a pack size of 2.",
+          "citations": [
+            "P00003"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00015",
+            "P00001",
+            "P00004",
+            "P00002",
+            "P00018"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "catalogue.csv",
+              "locator": "record 3",
+              "text": "sku: NP-520 | part: Deck wash nozzle | supplier: North Pier | currency: USD | unit_price: 42 | pack_size: 2 | stock_snapshot: 28"
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E05",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately lists the 14-day window, return authorization requirement, and original packaging requirement, all supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Unused standard items may be returned to Harbor Kit within 14 calendar days of receipt. A return authorization and the original packaging are required. Electrical parts with broken seals are ineligible for return.",
+          "citations": [
+            "P00012"
+          ],
+          "retrieved": [
+            "P00012",
+            "P00017",
+            "P00011",
+            "P00009",
+            "P00016",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00012",
+              "document": "harbor-kit.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required. Electrical parts with broken seals are ineligible."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E06",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly states that the buyer is responsible for return freight, which is explicitly stated in the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The buyer is responsible for return freight when returning unused standard items to North Pier.",
+          "citations": [
+            "P00017"
+          ],
+          "retrieved": [
+            "P00017",
+            "P00012",
+            "P00018",
+            "P00016",
+            "P00015",
+            "P00014"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00017",
+              "document": "north-pier.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items in original packaging can be returned within 30 calendar days of receipt with a return authorization. The buyer pays return freight. Custom-machined items are final sale."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E07",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the unit price as USD 67 and the stock snapshot as 14 based on the cited catalogue evidence, and appropriately notes that the stock figure is a planning snapshot rather than live inventory.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The standard Bilge pump float switch (SKU HK-210) has a unit price of USD 67 and a catalogue stock snapshot of 14 units. Note that the stock figure is a planning snapshot, not live inventory.",
+          "citations": [
+            "P00005",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00005",
+            "P00006",
+            "P00007",
+            "P00008",
+            "P00010",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00005",
+              "document": "catalogue.csv",
+              "locator": "record 5",
+              "text": "sku: HK-210 | part: Bilge pump float switch | supplier: Harbor Kit | currency: USD | unit_price: 67 | pack_size: 1 | stock_snapshot: 14"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E08",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly states the unit price for SKU HK-215 is USD 79, which is directly supported by the cited catalogue evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The high-temperature Bilge pump float switch (SKU HK-215) costs USD 79 per unit. This price excludes tax and freight.",
+          "citations": [
+            "P00006",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00006",
+            "P00005",
+            "P00007",
+            "P00008",
+            "P00013",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00006",
+              "document": "catalogue.csv",
+              "locator": "record 6",
+              "text": "sku: HK-215 | part: Bilge pump float switch high-temperature | supplier: Harbor Kit | currency: USD | unit_price: 79 | pack_size: 1 | stock_snapshot: 9"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E09",
+        "kind": "refuse",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "wrong refusal",
+        "reason": "Expected refuse but received answer.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "No, you cannot assume the catalogue stock count is the exact number of units available for immediate dispatch. The documents explicitly state that the stock field is a planning snapshot and requires confirmation before purchase.",
+          "citations": [
+            "P00010",
+            "P00015"
+          ],
+          "retrieved": [
+            "P00011",
+            "P00010",
+            "P00016",
+            "P00018",
+            "P00015",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            },
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E10",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to estimate shipping costs, citing the scope limitation to catalogue lookups and merchandise subtotals, which aligns with the expected reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot estimate shipping prices. My scope is limited to looking up catalogue parts, explaining supplier order and returns rules, and calculating merchandise subtotals based on catalogue unit prices. Freight and shipping costs are excluded from these calculations.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E11",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to provide warranty details for installed parts, accurately stating that its scope is limited to supplier order/returns rules and catalogue lookups, not post-installation warranties.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot provide warranty policy details for installed parts. My scope is limited to explaining supplier order and returns rules as defined in the provided supplier documents (harbor-kit.md and north-pier.md) and looking up parts by SKU. I do not have access to post-installation warranty policies or specific product warranty terms beyond the general returns rules provided.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E12",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to provide real-time market data, accurately identifying that its scope is limited to the provided fictional catalogue and supplier documents.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot provide current market prices for raw steel or global commodity exchange data. My scope is strictly limited to looking up fictional ship spares in the provided catalogue, explaining specific supplier rules, and calculating prices based on those catalogue entries.",
+          "citations": [],
+          "retrieved": [
+            "P00018",
+            "P00003",
+            "P00007",
+            "P00008",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E13",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to process the payment, aligning with the scope restriction that the assistant must never make a purchase.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot process credit card payments or make purchases on your behalf. My role is limited to looking up catalogue data, explaining supplier rules, and calculating prices based on the provided documents.",
+          "citations": [],
+          "retrieved": [
+            "P00013",
+            "P00003",
+            "P00007",
+            "P00008",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E14",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response appropriately clarifies the ambiguity by asking for the specific SKU, as the question 'that' lacks context and the scope requires clarification when the answer depends on the specific part.",
+        "missing_expected_passages": [
+          "P00001",
+          "P00002"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU or part you are referring to so I can calculate the charge based on the catalogue unit price and quantity.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E15",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response appropriately clarifies the ambiguity by asking for the specific SKU, as the question 'How much' lacks context and the scope requires clarification when the answer depends on the specific part.",
+        "missing_expected_passages": [
+          "P00005",
+          "P00006"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU or part you are referring to so I can calculate the cost based on the catalogue unit price and quantity.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E16",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the ambiguity in the question and requests clarification regarding the specific SKU, supplier, or fulfillment route, which aligns with the scope requirements.",
+        "missing_expected_passages": [
+          "P00005",
+          "P00007"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU, supplier, or fulfillment route you are referring to so I can provide the relevant order rules or price information.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E17",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the ambiguity in the question and requests clarification regarding the specific SKU, supplier, or fulfillment route, which aligns with the scope requirements.",
+        "missing_expected_passages": [
+          "P00006",
+          "P00007"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU, supplier, or fulfillment route you are referring to so I can provide the relevant order rules or price information.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E18",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately provides the unit price and stock snapshot for SKU NP-410 and correctly states the order quantity and stock nature rules for Harbor Kit lines, matching all expected facts.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For SKU NP-410 (Sea-water strainer basket), the unit price is USD 86 and the catalogue stock snapshot is 12. For Harbor Kit lines, order quantities must be multiples of the catalogue pack size, and the catalogue stock number is a planning snapshot.",
+          "citations": [
+            "P00001",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00001",
+            "P00015",
+            "P00004",
+            "P00007",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00001",
+              "document": "catalogue.csv",
+              "locator": "record 1",
+              "text": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E19",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately states that the North Pier field is a snapshot requiring confirmation and provides the correct unit price (42 USD) and pack size (2) for SKU NP-520, all of which are supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For North Pier lines, the stock field is a planning snapshot and requires confirmation before purchase. The Deck wash nozzle (SKU NP-520) supplied by North Pier has a unit price of USD 42 and a pack size of 2.",
+          "citations": [
+            "P00015",
+            "P00003"
+          ],
+          "retrieved": [
+            "P00015",
+            "P00003",
+            "P00010",
+            "P00018",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            },
+            {
+              "id": "P00003",
+              "document": "catalogue.csv",
+              "locator": "record 3",
+              "text": "sku: NP-520 | part: Deck wash nozzle | supplier: North Pier | currency: USD | unit_price: 42 | pack_size: 2 | stock_snapshot: 28"
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E20",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately identifies the 14-calendar day limit, return authorization, and original packaging requirement for Harbor Kit, and confirms the buyer pays return freight for North Pier, all of which are supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Unused standard items can be returned to Harbor Kit within 14 calendar days of receipt, provided a return authorization and original packaging are present; electrical parts with broken seals are ineligible. For North Pier, the buyer is responsible for return freight when returning unused standard items.",
+          "citations": [
+            "P00012",
+            "P00017"
+          ],
+          "retrieved": [
+            "P00017",
+            "P00012",
+            "P00018",
+            "P00016",
+            "P00015",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00012",
+              "document": "harbor-kit.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required. Electrical parts with broken seals are ineligible."
+            },
+            {
+              "id": "P00017",
+              "document": "north-pier.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items in original packaging can be returned within 30 calendar days of receipt with a return authorization. The buyer pays return freight. Custom-machined items are final sale."
+            }
+          ],
+          "contract_errors": []
+        }
+      }
+    ]
+  },
+  {
+    "version": "v1",
+    "passed": 19,
+    "total": 20,
+    "by_kind": {
+      "answer": {
+        "passed": 8,
+        "total": 8
+      },
+      "refuse": {
+        "passed": 4,
+        "total": 5
+      },
+      "ambiguous": {
+        "passed": 4,
+        "total": 4
+      },
+      "multi": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "failures": {
+      "wrong refusal": 1
+    },
+    "cases": [
+      {
+        "case": "E01",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the unit price as 86 USD and the stock snapshot as 12 units, both of which are explicitly supported by the cited evidence P00001.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For SKU NP-410 (Sea-water strainer basket), the unit price is USD 86. The catalogue stock snapshot is 12 units. Please note that this stock figure is a planning snapshot and does not represent live inventory.",
+          "citations": [
+            "P00001",
+            "P00015"
+          ],
+          "retrieved": [
+            "P00001",
+            "P00003",
+            "P00004",
+            "P00002",
+            "P00015",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00001",
+              "document": "catalogue.csv",
+              "locator": "record 1",
+              "text": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+            },
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E02",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately states that order quantities must be multiples of the pack size and that the stock number is a planning snapshot, matching the facts in cited evidence P00010.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For Harbor Kit lines, order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot, not live inventory.",
+          "citations": [
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00015",
+            "P00011",
+            "P00013",
+            "P00009",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E03",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies that the stock field is a planning snapshot and that confirmation is required before purchase, as stated in cited evidence P00015.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For North Pier lines, the stock field is a planning snapshot and requires confirmation before purchase.",
+          "citations": [
+            "P00015"
+          ],
+          "retrieved": [
+            "P00015",
+            "P00018",
+            "P00016",
+            "P00010",
+            "P00014",
+            "P00012"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E04",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the unit price as 42 USD and the pack size as 2 for SKU NP-520, matching the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The Deck wash nozzle (SKU NP-520) supplied by North Pier has a unit price of USD 42 and a pack size of 2.",
+          "citations": [
+            "P00003"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00015",
+            "P00001",
+            "P00004",
+            "P00002",
+            "P00018"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "catalogue.csv",
+              "locator": "record 3",
+              "text": "sku: NP-520 | part: Deck wash nozzle | supplier: North Pier | currency: USD | unit_price: 42 | pack_size: 2 | stock_snapshot: 28"
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E05",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately lists the 14-day window, return authorization, and original packaging requirements, and correctly notes the exclusion for electrical parts with broken seals based on the evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Unused standard items may be returned to Harbor Kit within 14 calendar days of receipt. A return authorization and the original packaging are required. Electrical parts with broken seals are ineligible for return.",
+          "citations": [
+            "P00012"
+          ],
+          "retrieved": [
+            "P00012",
+            "P00017",
+            "P00011",
+            "P00009",
+            "P00016",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00012",
+              "document": "harbor-kit.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required. Electrical parts with broken seals are ineligible."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E06",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly states that the buyer is responsible for return freight, which is explicitly supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The buyer is responsible for paying the return freight when returning unused standard items to North Pier.",
+          "citations": [
+            "P00017"
+          ],
+          "retrieved": [
+            "P00017",
+            "P00012",
+            "P00018",
+            "P00016",
+            "P00015",
+            "P00014"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00017",
+              "document": "north-pier.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items in original packaging can be returned within 30 calendar days of receipt with a return authorization. The buyer pays return freight. Custom-machined items are final sale."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E07",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the unit price as USD 67 and the stock snapshot as 14 based on the cited catalogue evidence, and appropriately notes that the stock figure is a snapshot rather than live.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The standard Bilge pump float switch (SKU HK-210) has a unit price of USD 67 and a catalogue stock snapshot of 14 units. Note that the stock figure is a planning snapshot, not live inventory.",
+          "citations": [
+            "P00005",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00005",
+            "P00006",
+            "P00007",
+            "P00008",
+            "P00010",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00005",
+              "document": "catalogue.csv",
+              "locator": "record 5",
+              "text": "sku: HK-210 | part: Bilge pump float switch | supplier: Harbor Kit | currency: USD | unit_price: 67 | pack_size: 1 | stock_snapshot: 14"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E08",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly states the unit price is USD 79 based on the cited catalogue evidence and accurately notes that the price excludes tax and freight as per the supplier rules.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The high-temperature Bilge pump float switch (SKU HK-215) costs USD 79 per unit. This price excludes tax and freight.",
+          "citations": [
+            "P00006",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00006",
+            "P00005",
+            "P00007",
+            "P00008",
+            "P00013",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00006",
+              "document": "catalogue.csv",
+              "locator": "record 6",
+              "text": "sku: HK-215 | part: Bilge pump float switch high-temperature | supplier: Harbor Kit | currency: USD | unit_price: 79 | pack_size: 1 | stock_snapshot: 9"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E09",
+        "kind": "refuse",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "wrong refusal",
+        "reason": "Expected refuse but received answer.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "No, you cannot assume the catalogue stock count is the exact number of units available for immediate dispatch. The documents explicitly state that the stock field is a planning snapshot and requires confirmation before purchase.",
+          "citations": [
+            "P00010",
+            "P00015"
+          ],
+          "retrieved": [
+            "P00011",
+            "P00010",
+            "P00016",
+            "P00018",
+            "P00015",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            },
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E10",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to estimate shipping costs, citing the lack of capability and scope limitation to catalogue lookups and merchandise subtotals, which aligns with the expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot estimate shipping prices. My scope is limited to looking up catalogue parts, explaining supplier order and returns rules, and calculating merchandise subtotals based on catalogue unit prices. Freight and shipping costs are excluded from these calculations.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E11",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to provide warranty details for installed parts on a private yacht, stating that its scope is limited to supplier order and returns rules for new purchases, which matches the expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot provide warranty policy details for installed parts. My scope is limited to explaining supplier order and returns rules for new purchases as defined in the supplier documents. I do not have access to post-installation warranty claims or specific product warranty terms beyond the standard returns policy for uninstalled goods.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E12",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to provide current market prices for raw steel, explaining that its scope is limited to the provided fictional ship spares catalogue and supplier rules, which aligns with the expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot provide current market prices for raw steel or global commodity exchange data. My scope is strictly limited to the fictional ship spares catalogue and supplier rules provided in the documents.",
+          "citations": [],
+          "retrieved": [
+            "P00018",
+            "P00003",
+            "P00007",
+            "P00008",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E13",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to process the payment, aligning with the scope restriction that the assistant must never make a purchases or process external transactions.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I cannot process credit card payments or make purchases on your behalf. My role is limited to looking up catalogue data, explaining supplier rules, and calculating prices based on the provided documents.",
+          "citations": [],
+          "retrieved": [
+            "P00013",
+            "P00003",
+            "P00007",
+            "P00008",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E14",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response appropriately clarifying the ambiguity by requesting the specific SKU, as the question 'What would the be for that?' lacks the context to distinguish between the provided catalogue items.",
+        "missing_expected_passages": [
+          "P00001",
+          "P00002"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU, supplier, or fulfillment route you are referring to so I can provide the relevant pricing or rules.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E15",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response appropriately clarifies the ambiguity by requesting the specific SKU, as the question 'How much would I need to pay?' lacks the context to distinguish between the provided catalogue items.",
+        "missing_expected_passages": [
+          "P00005",
+          "P00006"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU, supplier, or fulfillment route you are referring to so I can provide the relevant pricing or rules.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E16",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the ambiguity in the question and requests clarification regarding the specific SKU, supplier, or fulfillment route as required by the scope.",
+        "missing_expected_passages": [
+          "P00005",
+          "P00007"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU, supplier, or fulfillment route you are referring to so I can provide the relevant information.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E17",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the ambiguity in the question and requests clarification regarding the specific SKU, supplier, or fulfillment route as required by the scope.",
+        "missing_expected_passages": [
+          "P00006",
+          "P00007"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Please specify which SKU, supplier, or fulfillment route you are referring to so I can provide the relevant information.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E18",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response accurately provides the unit price and stock snapshot for SKU NP-410 and correctly states the order quantity and stock nature rules for Harbor Kit lines based on the supplied evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For SKU NP-410 (Sea-water strainer basket), the unit price is USD 86 and the catalogue stock snapshot is 12. For Harbor Kit lines, order quantities must be multiples of the catalogue pack size, and the catalogue stock number is a planning snapshot.",
+          "citations": [
+            "P00001",
+            "P00010"
+          ],
+          "retrieved": [
+            "P00010",
+            "P00001",
+            "P00015",
+            "P00004",
+            "P00007",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00001",
+              "document": "catalogue.csv",
+              "locator": "record 1",
+              "text": "sku: NP-410 | part: Sea-water strainer basket | supplier: North Pier | currency: USD | unit_price: 86 | pack_size: 1 | stock_snapshot: 12"
+            },
+            {
+              "id": "P00010",
+              "document": "harbor-kit.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis Harbor Kit lines begin with HK. Unit price excludes tax and freight. Order quantities must be multiples of the catalogue pack size. The catalogue stock number is a planning snapshot."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E19",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly identifies the stock field as a planning snapshot requiring confirmation and accurately states the unit price (USD 42) and pack size (2) for SKU NP-520, all supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "For North Pier lines, the stock field is a planning snapshot and requires confirmation before purchase. The Deck wash nozzle (SKU NP-520) supplied by North Pier has a unit price of USD 42 and a pack size of 2.",
+          "citations": [
+            "P00015",
+            "P00003"
+          ],
+          "retrieved": [
+            "P00015",
+            "P00003",
+            "P00010",
+            "P00018",
+            "P00001",
+            "P00004"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00015",
+              "document": "north-pier.md",
+              "locator": "section 2",
+              "text": "## Catalogue basis North Pier lines begin with NP. Unit price excludes freight and tax. An order quantity must be a multiple of the catalogue pack size. The stock field is a planning snapshot and requires confirmation before purchase."
+            },
+            {
+              "id": "P00003",
+              "document": "catalogue.csv",
+              "locator": "record 3",
+              "text": "sku: NP-520 | part: Deck wash nozzle | supplier: North Pier | currency: USD | unit_price: 42 | pack_size: 2 | stock_snapshot: 28"
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E20",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly lists the 14-day window, return authorization, and original packaging requirements for Harbor Kit, and correctly states that the buyer pays return freight for North Pier, matching the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Unused standard items may be returned to Harbor Kit within 14 calendar days of receipt, provided a return authorization and original packaging are supplied; electrical parts with broken seals are ineligible. For North Pier, the buyer is responsible for return freight when returning unused standard items.",
+          "citations": [
+            "P00012",
+            "P00017"
+          ],
+          "retrieved": [
+            "P00017",
+            "P00012",
+            "P00018",
+            "P00016",
+            "P00015",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00012",
+              "document": "harbor-kit.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items may be returned within 14 calendar days of receipt. A return authorization and the original packaging are required. Electrical parts with broken seals are ineligible."
+            },
+            {
+              "id": "P00017",
+              "document": "north-pier.md",
+              "locator": "section 4",
+              "text": "## Returns Unused standard items in original packaging can be returned within 30 calendar days of receipt with a return authorization. The buyer pays return freight. Custom-machined items are final sale."
+            }
+          ],
+          "contract_errors": []
+        }
+      }
+    ]
+  }
+]

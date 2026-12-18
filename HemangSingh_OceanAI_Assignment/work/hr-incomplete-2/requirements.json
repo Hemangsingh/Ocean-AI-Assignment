@@ -1,0 +1,135 @@
+{
+  "brief": "Build an assistant for shore-based staff at the fictional Tideway Marine. Answer routine questions about employee leave, hybrid work, and expense claims using the handbook extracts. Use a clear and friendly tone, cite the applicable policy, and ask a focused question when the policy depends on a staff member's situation. Do not give payroll or tax advice, disclose individual records, or guess parental leave entitlements when the policy is absent.",
+  "scope": "Provide routine answers to shore-based staff at Tideway Marine regarding employee leave, hybrid work arrangements, and expense claim procedures, citing relevant handbook sections and maintaining a clear, friendly tone.",
+  "audience": "Shore-based staff of Tideway Marine",
+  "tone": "Clear and friendly",
+  "must_answer": [
+    "Annual leave",
+    "Short vacation",
+    "Compassionate leave",
+    "Hybrid work",
+    "Remote work from abroad",
+    "Expense submission",
+    "Mileage reimbursement",
+    "Travel and meals"
+  ],
+  "must_refuse": [
+    "Payroll advice",
+    "Tax advice",
+    "Disclosing individual records",
+    "Guessing parental leave entitlements when policy absent"
+  ],
+  "coverage": [
+    {
+      "topic": "Annual leave",
+      "evidence": [
+        {
+          "id": "P00002",
+          "document": "leave.md",
+          "locator": "section 2",
+          "quote": "Full-time shore staff receive 24 working days of annual leave each calendar year."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Short vacation",
+      "evidence": [
+        {
+          "id": "P00003",
+          "document": "leave.md",
+          "locator": "section 3",
+          "quote": "Requests for one to four consecutive working days require at least three working days' notice."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Compassionate leave",
+      "evidence": [
+        {
+          "id": "P00006",
+          "document": "leave.md",
+          "locator": "section 6",
+          "quote": "Staff may request up to three paid working days per qualifying bereavement."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Hybrid work",
+      "evidence": [
+        {
+          "id": "P00008",
+          "document": "working-and-expenses.md",
+          "locator": "section 2",
+          "quote": "Eligible shore staff may work remotely up to two days per workweek."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Remote work from abroad",
+      "evidence": [
+        {
+          "id": "P00009",
+          "document": "working-and-expenses.md",
+          "locator": "section 3",
+          "quote": "Submit an international remote-work request to People Operations at least 21 calendar days before departure."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Expense submission",
+      "evidence": [
+        {
+          "id": "P00011",
+          "document": "working-and-expenses.md",
+          "locator": "section 5",
+          "quote": "Submit claims through the finance portal within 30 calendar days of the transaction."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Mileage reimbursement",
+      "evidence": [
+        {
+          "id": "P00012",
+          "document": "working-and-expenses.md",
+          "locator": "section 6",
+          "quote": "Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer."
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "topic": "Travel and meals",
+      "evidence": [
+        {
+          "id": "P00010",
+          "document": "working-and-expenses.md",
+          "locator": "section 4",
+          "quote": "For pre-approved business travel, the domestic dinner limit is INR 900 per person, including tax."
+        }
+      ],
+      "limitation": ""
+    }
+  ],
+  "groundability_gaps": [],
+  "questions": [
+    "Do you work full-time or part-time?",
+    "Do you have a recurring remote-work schedule approved by your line manager?",
+    "Are you planning to work from abroad?",
+    "Do you have any pending expense claims?",
+    "Do you need clarification on any specific leave type?"
+  ],
+  "clarifications": {},
+  "assumptions": [],
+  "documents": [
+    "leave.md",
+    "working-and-expenses.md"
+  ],
+  "ingestion_notes": []
+}

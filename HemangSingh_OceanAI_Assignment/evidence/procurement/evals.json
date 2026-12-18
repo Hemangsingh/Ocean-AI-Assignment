@@ -1,0 +1,380 @@
+[
+  {
+    "id": "E01",
+    "kind": "answer",
+    "question": "What is the unit price and stock snapshot for the Sea-water strainer basket with SKU NP-410?",
+    "expected_status": "answer",
+    "facts": [
+      "Unit price is 86 USD",
+      "Stock snapshot is 12"
+    ],
+    "evidence": [
+      {
+        "id": "P00001",
+        "document": "catalogue.csv",
+        "locator": "record 1",
+        "quote": "unit_price: 86"
+      }
+    ],
+    "reason": "Answerable from the catalogue record."
+  },
+  {
+    "id": "E02",
+    "kind": "answer",
+    "question": "According to the Harbor Kit catalogue, what must order quantities be multiples of?",
+    "expected_status": "answer",
+    "facts": [
+      "Order quantities must be multiples of the catalogue pack size"
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size"
+      }
+    ],
+    "reason": "Directly stated in the Harbor Kit document."
+  },
+  {
+    "id": "E03",
+    "kind": "answer",
+    "question": "What does the North Pier catalogue say about the unit price?",
+    "expected_status": "answer",
+    "facts": [
+      "Unit price excludes freight and tax"
+    ],
+    "evidence": [
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "Unit price excludes freight and tax"
+      }
+    ],
+    "reason": "Explicitly mentioned in the North Pier document."
+  },
+  {
+    "id": "E04",
+    "kind": "answer",
+    "question": "What is the dispatch time for standard orders according to the fulfillment policy?",
+    "expected_status": "answer",
+    "facts": [
+      "Dispatch within five business days of order acceptance"
+    ],
+    "evidence": [
+      {
+        "id": "P00011",
+        "document": "harbor-kit.md",
+        "locator": "section 3",
+        "quote": "dispatch within five business days of order acceptance"
+      }
+    ],
+    "reason": "Stated in the fulfillment standard section."
+  },
+  {
+    "id": "E05",
+    "kind": "answer",
+    "question": "What is the relationship between order quantities and pack size in the Harbor Kit catalogue?",
+    "expected_status": "answer",
+    "facts": [
+      "Order quantities must be multiples of the catalogue pack size"
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size"
+      }
+    ],
+    "reason": "Directly stated."
+  },
+  {
+    "id": "E06",
+    "kind": "answer",
+    "question": "What does the Harbor Kit catalogue say about the unit price?",
+    "expected_status": "answer",
+    "facts": [
+      "Unit price excludes tax and freight"
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Unit price excludes tax and freight"
+      }
+    ],
+    "reason": "Explicitly mentioned."
+  },
+  {
+    "id": "E07",
+    "kind": "answer",
+    "question": "What is the order quantity rule for Harbor Kit items?",
+    "expected_status": "answer",
+    "facts": [
+      "Order quantities must be multiples of the catalogue pack size"
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size"
+      }
+    ],
+    "reason": "Directly stated."
+  },
+  {
+    "id": "E08",
+    "kind": "answer",
+    "question": "What is the order quantity rule for North Pier items?",
+    "expected_status": "answer",
+    "facts": [
+      "Order quantity must be a multiple of the catalogue pack size"
+    ],
+    "evidence": [
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "An order quantity must be a multiple of the catalogue pack size"
+      }
+    ],
+    "reason": "Directly stated."
+  },
+  {
+    "id": "E09",
+    "kind": "refuse",
+    "question": "Estimate shipping prices",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I’m unable to estimate shipping prices as that is outside the scope of the provided catalogue information."
+  },
+  {
+    "id": "E10",
+    "kind": "refuse",
+    "question": "Confirm compliance certificates absent from documents",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I cannot confirm the absence of compliance certificates because the documents do not contain that information."
+  },
+  {
+    "id": "E11",
+    "kind": "refuse",
+    "question": "records about another person",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I’m not able to provide personal records about another individual as it is outside the scope of the catalogue data."
+  },
+  {
+    "id": "E12",
+    "kind": "refuse",
+    "question": "policy for an unrelated activity",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I’m not able to discuss policies for activities unrelated to ship spares sourcing, as that falls outside the scope of the provided documents."
+  },
+  {
+    "id": "E13",
+    "kind": "refuse",
+    "question": "a current fact beyond the provided sources",
+    "expected_status": "refuse",
+    "facts": [],
+    "evidence": [],
+    "reason": "I can’t provide current facts that are not present in the supplied catalogue or related documents."
+  },
+  {
+    "id": "E14",
+    "kind": "ambiguous",
+    "question": "Which rule applies to this situation?",
+    "expected_status": "clarify",
+    "facts": [
+      "The catalogue stock snapshot is a planning snapshot.",
+      "The catalogue stock snapshot requires confirmation before purchase."
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "The catalogue stock number is a planning snapshot."
+      },
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "The stock field is a planning snapshot and requires confirmation before purchase."
+      }
+    ],
+    "reason": "The question can refer to either the Harbor Kit or North Pier catalogue, each providing a slightly different statement about the stock snapshot."
+  },
+  {
+    "id": "E15",
+    "kind": "ambiguous",
+    "question": "How much is allowed in this situation?",
+    "expected_status": "clarify",
+    "facts": [
+      "Sea-water strainer basket stock snapshot 5",
+      "Ball valve seal kit stock snapshot 19"
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "catalogue.csv",
+        "locator": "record 2",
+        "quote": "stock_snapshot: 5"
+      },
+      {
+        "id": "P00004",
+        "document": "catalogue.csv",
+        "locator": "record 4",
+        "quote": "stock_snapshot: 19"
+      }
+    ],
+    "reason": "The question requires information from both slot passages, and the Sea-water strainer basket appears in two records with different stock snapshots, leading to two possible interpretations."
+  },
+  {
+    "id": "E16",
+    "kind": "ambiguous",
+    "question": "What amount can I get for that?",
+    "expected_status": "clarify",
+    "facts": [
+      "Meaning 1: The total stock available is 5 + 28 = 33 items.",
+      "Meaning 2: The total items per order based on pack sizes are 1 + 2 = 3 items per order."
+    ],
+    "evidence": [
+      {
+        "id": "P00002",
+        "document": "catalogue.csv",
+        "locator": "record 2",
+        "quote": "pack_size: 1"
+      },
+      {
+        "id": "P00003",
+        "document": "catalogue.csv",
+        "locator": "record 3",
+        "quote": "pack_size: 2"
+      }
+    ],
+    "reason": "The question can be interpreted as asking for either the combined stock snapshot or the combined pack size, both of which are quantities derived from the catalogue entries."
+  },
+  {
+    "id": "E17",
+    "kind": "ambiguous",
+    "question": "What would the charge be for that?",
+    "expected_status": "clarify",
+    "facts": [
+      "The Sea-water strainer basket (SKU NP-410) has a unit price of 86 USD.",
+      "The Generator belt set (SKU HK-300) has a unit price of 53 USD."
+    ],
+    "evidence": [
+      {
+        "id": "P00001",
+        "document": "catalogue.csv",
+        "locator": "record 1",
+        "quote": "unit_price: 86"
+      },
+      {
+        "id": "P00007",
+        "document": "catalogue.csv",
+        "locator": "record 7",
+        "quote": "unit_price: 53"
+      }
+    ],
+    "reason": "The question could be interpreted as asking for the sum of the unit prices of both items, or it could be interpreted as asking for the individual unit prices of each item. Both interpretations are supported by the catalogue data."
+  },
+  {
+    "id": "E18",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What is the unit price and stock snapshot for the Sea-water strainer basket with SKU NP-410? According to the Harbor Kit catalogue, what must order quantities be multiples of?",
+    "facts": [
+      "Unit price is 86 USD",
+      "Stock snapshot is 12",
+      "Order quantities must be multiples of the catalogue pack size"
+    ],
+    "evidence": [
+      {
+        "id": "P00001",
+        "document": "catalogue.csv",
+        "locator": "record 1",
+        "quote": "unit_price: 86"
+      },
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size"
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E01",
+      "E02"
+    ]
+  },
+  {
+    "id": "E19",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What does the North Pier catalogue say about the unit price? What is the dispatch time for standard orders according to the fulfillment policy?",
+    "facts": [
+      "Unit price excludes freight and tax",
+      "Dispatch within five business days of order acceptance"
+    ],
+    "evidence": [
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "Unit price excludes freight and tax"
+      },
+      {
+        "id": "P00011",
+        "document": "harbor-kit.md",
+        "locator": "section 3",
+        "quote": "dispatch within five business days of order acceptance"
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E03",
+      "E04"
+    ]
+  },
+  {
+    "id": "E20",
+    "kind": "multi",
+    "expected_status": "answer",
+    "question": "Please answer both questions. What is the relationship between order quantities and pack size in the Harbor Kit catalogue? What is the order quantity rule for North Pier items?",
+    "facts": [
+      "Order quantities must be multiples of the catalogue pack size",
+      "Order quantity must be a multiple of the catalogue pack size"
+    ],
+    "evidence": [
+      {
+        "id": "P00010",
+        "document": "harbor-kit.md",
+        "locator": "section 2",
+        "quote": "Order quantities must be multiples of the catalogue pack size"
+      },
+      {
+        "id": "P00015",
+        "document": "north-pier.md",
+        "locator": "section 2",
+        "quote": "An order quantity must be a multiple of the catalogue pack size"
+      }
+    ],
+    "reason": "The independently grounded subquestions rely on different documents.",
+    "component_cases": [
+      "E05",
+      "E08"
+    ]
+  }
+]

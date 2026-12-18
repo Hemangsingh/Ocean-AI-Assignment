@@ -1,0 +1,16 @@
+[
+  {
+    "version": "v1",
+    "category": "wrong refusal",
+    "targeted_cases": [
+      "E09"
+    ],
+    "field": "repair_instructions",
+    "added": "When the provided context does not contain sufficient evidence to support a definitive answer, explicitly refuse to answer by stating that the information is unavailable, rather than generating a speculative response.",
+    "reason": "The failure pattern indicates the assistant answered when it should have refused. This instruction enforces a strict evidence-based gate: if the context lacks the necessary facts to derive the answer, the correct behavior is to refuse, preventing hallucinations or out-of-scope responses.",
+    "before": 19,
+    "after": 19,
+    "accepted": false,
+    "regressions": []
+  }
+]

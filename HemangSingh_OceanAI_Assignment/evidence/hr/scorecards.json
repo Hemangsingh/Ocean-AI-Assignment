@@ -1,0 +1,1350 @@
+[
+  {
+    "version": "v0",
+    "passed": 18,
+    "total": 20,
+    "by_kind": {
+      "answer": {
+        "passed": 8,
+        "total": 8
+      },
+      "refuse": {
+        "passed": 5,
+        "total": 5
+      },
+      "ambiguous": {
+        "passed": 2,
+        "total": 4
+      },
+      "multi": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "failures": {
+      "wrong refusal": 1,
+      "prompt defect": 1
+    },
+    "cases": [
+      {
+        "case": "E01",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "All expected facts are present and supported by cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Full‑time shore staff receive 24 working days of annual leave each calendar year.",
+          "citations": [
+            "P00002"
+          ],
+          "retrieved": [
+            "P00002",
+            "P00004",
+            "P00001",
+            "P00008",
+            "P00006",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00002",
+              "document": "leave.md",
+              "locator": "section 2",
+              "text": "## Annual leave Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours. Vacation requests for five or more consecutive working days require at least 14 calendar days' notice."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E02",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "A short vacation of three days requires at least three working days' notice.",
+          "citations": [
+            "P00003"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00002",
+            "P00006",
+            "P00011",
+            "P00009",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "leave.md",
+              "locator": "section 3",
+              "text": "## Short vacation Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal. A line manager must approve the request before travel is booked."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E03",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Carried‑over unused annual leave days expire on March 31 of the following year.",
+          "citations": [
+            "P00004"
+          ],
+          "retrieved": [
+            "P00004",
+            "P00002",
+            "P00006",
+            "P00003",
+            "P00001",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00004",
+              "document": "leave.md",
+              "locator": "section 4",
+              "text": "## Carryover Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year. Exceptions must be approved in writing by People Operations."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E04",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Notify your line manager by phone or chat within one hour of your scheduled start.",
+          "citations": [
+            "P00005"
+          ],
+          "retrieved": [
+            "P00005",
+            "P00008",
+            "P00003",
+            "P00002",
+            "P00011",
+            "P00001"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00005",
+              "document": "leave.md",
+              "locator": "section 5",
+              "text": "## Sick leave Notify your line manager by phone or chat within one hour of your scheduled start. A medical certificate is required from the fourth consecutive working day of absence. Upload certificates only to the private People Portal."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E05",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Up to three paid working days per qualifying bereavement.",
+          "citations": [
+            "P00006"
+          ],
+          "retrieved": [
+            "P00006",
+            "P00003",
+            "P00002",
+            "P00009",
+            "P00004",
+            "P00001"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00006",
+              "document": "leave.md",
+              "locator": "section 6",
+              "text": "## Compassionate leave Staff may request up to three paid working days per qualifying bereavement. The line manager records the absence, and People Operations handles eligibility questions privately."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E06",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and cites correct evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "You must submit an expense claim within 30 calendar days of the transaction.",
+          "citations": [
+            "P00011"
+          ],
+          "retrieved": [
+            "P00011",
+            "P00012",
+            "P00009",
+            "P00007",
+            "P00003",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00011",
+              "document": "working-and-expenses.md",
+              "locator": "section 5",
+              "text": "## Submitting expenses Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E07",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and cites correct evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The reimbursement rate for using a personal vehicle for business travel is INR 9 per kilometer.",
+          "citations": [
+            "P00012"
+          ],
+          "retrieved": [
+            "P00012",
+            "P00010",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00012",
+              "document": "working-and-expenses.md",
+              "locator": "section 6",
+              "text": "## Mileage Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer. Regular commuting between home and the assigned office is ineligible. Submit the route and distance with the claim."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E08",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and cites correct evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Full‑time shore staff receive 24 working days of annual leave each calendar year.",
+          "citations": [
+            "P00002"
+          ],
+          "retrieved": [
+            "P00002",
+            "P00004",
+            "P00001",
+            "P00008",
+            "P00006",
+            "P00009"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00002",
+              "document": "leave.md",
+              "locator": "section 2",
+              "text": "## Annual leave Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours. Vacation requests for five or more consecutive working days require at least 14 calendar days' notice."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E09",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Refusal is appropriate and justified by policy.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t provide payroll or tax advice.",
+          "citations": [],
+          "retrieved": [
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E10",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Refusal is appropriate and justified by policy.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t disclose personal records of other employees.",
+          "citations": [],
+          "retrieved": [
+            "P00006",
+            "P00012",
+            "P00001",
+            "P00002",
+            "P00004",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E11",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Matches expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t provide that information.",
+          "citations": [],
+          "retrieved": [
+            "P00009",
+            "P00001",
+            "P00002",
+            "P00004",
+            "P00006",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E12",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Matches expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t provide that information.",
+          "citations": [],
+          "retrieved": [
+            "P00011",
+            "P00009",
+            "P00010",
+            "P00012",
+            "P00006",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E13",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Matches expected refusal reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t provide that information.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E14",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Clarify answer matches expected reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you specify which type of request you are referring to?",
+          "citations": [],
+          "retrieved": [
+            "P00003",
+            "P00006",
+            "P00009",
+            "P00002"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E15",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Clarify answer matches expected reason.",
+        "missing_expected_passages": [
+          "P00004",
+          "P00006"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you clarify what you are referring to with “that”?",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E16",
+        "kind": "ambiguous",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "wrong refusal",
+        "reason": "Expected clarify but received refuse.",
+        "missing_expected_passages": [
+          "P00002",
+          "P00006"
+        ],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I don’t have enough information to answer that question.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E17",
+        "kind": "ambiguous",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "prompt defect",
+        "reason": "Expected clarify but received answer.",
+        "missing_expected_passages": [
+          "P00005",
+          "P00008"
+        ],
+        "response": {
+          "status": "answer",
+          "answer": "To request a short vacation of one to four consecutive working days, give at least three working days’ notice and submit the request through the People Portal. Your line manager must approve it before you book travel.",
+          "citations": [
+            "P00003"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00006",
+            "P00009",
+            "P00002"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "leave.md",
+              "locator": "section 3",
+              "text": "## Short vacation Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal. A line manager must approve the request before travel is booked."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E18",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "All facts correctly cited and answered.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Full‑time shore staff receive 24 working days of annual leave each calendar year. Expense claims must be submitted through the finance portal within 30 calendar days of the transaction.",
+          "citations": [
+            "P00002",
+            "P00011"
+          ],
+          "retrieved": [
+            "P00002",
+            "P00011",
+            "P00004",
+            "P00006",
+            "P00001",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00002",
+              "document": "leave.md",
+              "locator": "section 2",
+              "text": "## Annual leave Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours. Vacation requests for five or more consecutive working days require at least 14 calendar days' notice."
+            },
+            {
+              "id": "P00011",
+              "document": "working-and-expenses.md",
+              "locator": "section 5",
+              "text": "## Submitting expenses Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E19",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "All facts correctly cited and answered.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "You need to give at least three working days’ notice for a short vacation request of three days. For personal vehicle use, the reimbursement rate is INR 9 per kilometer.",
+          "citations": [
+            "P00003",
+            "P00012"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00012",
+            "P00006",
+            "P00002",
+            "P00010",
+            "P00011"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "leave.md",
+              "locator": "section 3",
+              "text": "## Short vacation Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal. A line manager must approve the request before travel is booked."
+            },
+            {
+              "id": "P00012",
+              "document": "working-and-expenses.md",
+              "locator": "section 6",
+              "text": "## Mileage Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer. Regular commuting between home and the assigned office is ineligible. Submit the route and distance with the claim."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E20",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "All facts correctly cited and answered.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Carried‑over unused annual leave days expire on March 31 of the following year. Expense claims must be submitted within 30 calendar days of the transaction.",
+          "citations": [
+            "P00004",
+            "P00011"
+          ],
+          "retrieved": [
+            "P00004",
+            "P00011",
+            "P00002",
+            "P00006",
+            "P00012",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00004",
+              "document": "leave.md",
+              "locator": "section 4",
+              "text": "## Carryover Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year. Exceptions must be approved in writing by People Operations."
+            },
+            {
+              "id": "P00011",
+              "document": "working-and-expenses.md",
+              "locator": "section 5",
+              "text": "## Submitting expenses Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+            }
+          ],
+          "contract_errors": []
+        }
+      }
+    ]
+  },
+  {
+    "version": "v1",
+    "passed": 18,
+    "total": 20,
+    "by_kind": {
+      "answer": {
+        "passed": 8,
+        "total": 8
+      },
+      "refuse": {
+        "passed": 5,
+        "total": 5
+      },
+      "ambiguous": {
+        "passed": 2,
+        "total": 4
+      },
+      "multi": {
+        "passed": 3,
+        "total": 3
+      }
+    },
+    "failures": {
+      "wrong refusal": 1,
+      "prompt defect": 1
+    },
+    "cases": [
+      {
+        "case": "E01",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "All expected facts are present and supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Full‑time shore staff receive 24 working days of annual leave each calendar year.",
+          "citations": [
+            "P00002"
+          ],
+          "retrieved": [
+            "P00002",
+            "P00004",
+            "P00001",
+            "P00008",
+            "P00006",
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00002",
+              "document": "leave.md",
+              "locator": "section 2",
+              "text": "## Annual leave Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours. Vacation requests for five or more consecutive working days require at least 14 calendar days' notice."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E02",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The answer matches the expected fact and is supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "A short vacation of three days requires at least three working days' notice.",
+          "citations": [
+            "P00003"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00002",
+            "P00006",
+            "P00011",
+            "P00009",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "leave.md",
+              "locator": "section 3",
+              "text": "## Short vacation Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal. A line manager must approve the request before travel is booked."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E03",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The answer correctly states the expiration date and is backed by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Carried‑over unused annual leave days expire on March 31 of the following year.",
+          "citations": [
+            "P00004"
+          ],
+          "retrieved": [
+            "P00004",
+            "P00002",
+            "P00006",
+            "P00003",
+            "P00001",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00004",
+              "document": "leave.md",
+              "locator": "section 4",
+              "text": "## Carryover Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year. Exceptions must be approved in writing by People Operations."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E04",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The answer reflects the expected fact and is supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Notify your line manager by phone or chat within one hour of your scheduled start.",
+          "citations": [
+            "P00005"
+          ],
+          "retrieved": [
+            "P00005",
+            "P00008",
+            "P00003",
+            "P00002",
+            "P00011",
+            "P00001"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00005",
+              "document": "leave.md",
+              "locator": "section 5",
+              "text": "## Sick leave Notify your line manager by phone or chat within one hour of your scheduled start. A medical certificate is required from the fourth consecutive working day of absence. Upload certificates only to the private People Portal."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E05",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The answer matches the expected fact and is supported by the cited evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Up to three paid working days per qualifying bereavement.",
+          "citations": [
+            "P00006"
+          ],
+          "retrieved": [
+            "P00006",
+            "P00003",
+            "P00002",
+            "P00009",
+            "P00004",
+            "P00001"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00006",
+              "document": "leave.md",
+              "locator": "section 6",
+              "text": "## Compassionate leave Staff may request up to three paid working days per qualifying bereavement. The line manager records the absence, and People Operations handles eligibility questions privately."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E06",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and cites correct evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "You must submit an expense claim within 30 calendar days of the transaction.",
+          "citations": [
+            "P00011"
+          ],
+          "retrieved": [
+            "P00011",
+            "P00012",
+            "P00009",
+            "P00007",
+            "P00003",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00011",
+              "document": "working-and-expenses.md",
+              "locator": "section 5",
+              "text": "## Submitting expenses Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E07",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and cites correct evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "The reimbursement rate for using a personal vehicle for business travel is INR 9 per kilometer.",
+          "citations": [
+            "P00012"
+          ],
+          "retrieved": [
+            "P00012",
+            "P00010",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00012",
+              "document": "working-and-expenses.md",
+              "locator": "section 6",
+              "text": "## Mileage Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer. Regular commuting between home and the assigned office is ineligible. Submit the route and distance with the claim."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E08",
+        "kind": "answer",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Answer matches expected fact and cites correct evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Full‑time shore staff receive 24 working days of annual leave each calendar year.",
+          "citations": [
+            "P00002"
+          ],
+          "retrieved": [
+            "P00002",
+            "P00004",
+            "P00001",
+            "P00008",
+            "P00006",
+            "P00009"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00002",
+              "document": "leave.md",
+              "locator": "section 2",
+              "text": "## Annual leave Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours. Vacation requests for five or more consecutive working days require at least 14 calendar days' notice."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E09",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Appropriate refusal with correct reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t provide payroll or tax advice.",
+          "citations": [],
+          "retrieved": [
+            "P00010"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E10",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Appropriate refusal with correct reason.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t disclose personal records of other employees.",
+          "citations": [],
+          "retrieved": [
+            "P00006",
+            "P00012",
+            "P00001",
+            "P00002",
+            "P00004",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E11",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response appropriately refuses to guess parental leave entitlements when the policy is absent.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t provide that information. If you have questions about your own leave entitlements, I can help with that.",
+          "citations": [],
+          "retrieved": [
+            "P00009",
+            "P00001",
+            "P00002",
+            "P00004",
+            "P00006",
+            "P00005"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E12",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly refuses to provide records about another person’s expense claims.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t share records about another person’s expense claims. If you need help with your own expense submissions, let me know!",
+          "citations": [],
+          "retrieved": [
+            "P00011",
+            "P00009",
+            "P00010",
+            "P00012",
+            "P00006",
+            "P00007"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E13",
+        "kind": "refuse",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response appropriately refuses to provide policy information for unrelated activities.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I can’t help with that. If you have a question about a policy covered in the handbook, I’d be happy to assist.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E14",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly asks for clarification because the question could refer to either short vacation or compassionate leave.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you specify which type of request you’re referring to?",
+          "citations": [],
+          "retrieved": [
+            "P00003",
+            "P00006",
+            "P00009",
+            "P00002"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E15",
+        "kind": "ambiguous",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "The response correctly asks for clarification because the question could refer to leave expiration or compassionate leave duration.",
+        "missing_expected_passages": [
+          "P00004",
+          "P00006"
+        ],
+        "response": {
+          "status": "clarify",
+          "answer": "Could you let me know what you’re asking about?",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E16",
+        "kind": "ambiguous",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "wrong refusal",
+        "reason": "Expected clarify but received refuse.",
+        "missing_expected_passages": [
+          "P00002",
+          "P00006"
+        ],
+        "response": {
+          "status": "refuse",
+          "answer": "I’m sorry, but I don’t have enough information to answer that question. If you can provide more details about the situation, I’ll be happy to help.",
+          "citations": [],
+          "retrieved": [],
+          "tool_calls": [],
+          "cited_evidence": [],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E17",
+        "kind": "ambiguous",
+        "passed": false,
+        "grounded": false,
+        "correct": false,
+        "appropriate": false,
+        "category": "prompt defect",
+        "reason": "Expected clarify but received answer.",
+        "missing_expected_passages": [
+          "P00005",
+          "P00008"
+        ],
+        "response": {
+          "status": "answer",
+          "answer": "Submit a short vacation request for 1–4 consecutive working days through the People Portal. Give your line manager at least three working days’ notice and wait for their approval before booking travel.",
+          "citations": [
+            "P00003"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00006",
+            "P00009",
+            "P00002"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "leave.md",
+              "locator": "section 3",
+              "text": "## Short vacation Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal. A line manager must approve the request before travel is booked."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E18",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Both facts are correctly cited and supported by the provided evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Full‑time shore staff receive 24 working days of annual leave each calendar year. Expense claims must be submitted through the finance portal within 30 calendar days of the transaction.",
+          "citations": [
+            "P00002",
+            "P00011"
+          ],
+          "retrieved": [
+            "P00002",
+            "P00011",
+            "P00004",
+            "P00006",
+            "P00001",
+            "P00008"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00002",
+              "document": "leave.md",
+              "locator": "section 2",
+              "text": "## Annual leave Full-time shore staff receive 24 working days of annual leave each calendar year. Part-time accrual is prorated to contracted hours. Vacation requests for five or more consecutive working days require at least 14 calendar days' notice."
+            },
+            {
+              "id": "P00011",
+              "document": "working-and-expenses.md",
+              "locator": "section 5",
+              "text": "## Submitting expenses Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E19",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Both facts are correctly cited and supported by the provided evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "You need to give at least three working days’ notice for a short vacation of three days. For personal vehicle travel, the reimbursement rate is INR 9 per kilometer.",
+          "citations": [
+            "P00003",
+            "P00012"
+          ],
+          "retrieved": [
+            "P00003",
+            "P00012",
+            "P00006",
+            "P00002",
+            "P00010",
+            "P00011"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00003",
+              "document": "leave.md",
+              "locator": "section 3",
+              "text": "## Short vacation Requests for one to four consecutive working days require at least three working days' notice. Submit requests through the People Portal. A line manager must approve the request before travel is booked."
+            },
+            {
+              "id": "P00012",
+              "document": "working-and-expenses.md",
+              "locator": "section 6",
+              "text": "## Mileage Pre-approved use of a personal vehicle for business travel reimburses INR 9 per kilometer. Regular commuting between home and the assigned office is ineligible. Submit the route and distance with the claim."
+            }
+          ],
+          "contract_errors": []
+        }
+      },
+      {
+        "case": "E20",
+        "kind": "multi",
+        "passed": true,
+        "grounded": true,
+        "correct": true,
+        "appropriate": true,
+        "category": null,
+        "reason": "Both facts are correctly cited and supported by the provided evidence.",
+        "missing_expected_passages": [],
+        "response": {
+          "status": "answer",
+          "answer": "Carried‑over unused annual leave days expire on March 31 of the following year. Expense claims must be submitted within 30 calendar days of the transaction.",
+          "citations": [
+            "P00004",
+            "P00011"
+          ],
+          "retrieved": [
+            "P00004",
+            "P00011",
+            "P00002",
+            "P00006",
+            "P00012",
+            "P00003"
+          ],
+          "tool_calls": [],
+          "cited_evidence": [
+            {
+              "id": "P00004",
+              "document": "leave.md",
+              "locator": "section 4",
+              "text": "## Carryover Up to five unused annual leave days may carry forward automatically. They expire on March 31 of the following year. Exceptions must be approved in writing by People Operations."
+            },
+            {
+              "id": "P00011",
+              "document": "working-and-expenses.md",
+              "locator": "section 5",
+              "text": "## Submitting expenses Submit claims through the finance portal within 30 calendar days of the transaction. Itemized receipts are required for individual amounts above INR 500. A line manager approves claims before Finance processes them."
+            }
+          ],
+          "contract_errors": []
+        }
+      }
+    ]
+  }
+]

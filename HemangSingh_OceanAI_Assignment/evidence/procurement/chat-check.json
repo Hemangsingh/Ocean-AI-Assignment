@@ -1,0 +1,27 @@
+{
+  "question": "What is the merchandise subtotal for eight HK-320 units before tax and freight?",
+  "status": "answer",
+  "answer": "The merchandise subtotal for eight HK‑320 units is USD 96 before tax and freight.",
+  "citations": [
+    "P00008"
+  ],
+  "retrieved": [
+    "P00018",
+    "P00010",
+    "P00015",
+    "P00008",
+    "P00013",
+    "P00007",
+    "P00005"
+  ],
+  "tool_calls": [],
+  "cited_evidence": [
+    {
+      "id": "P00008",
+      "document": "catalogue.csv",
+      "locator": "record 8",
+      "text": "sku: HK-320 | part: Hydraulic hose collar | supplier: Harbor Kit | currency: USD | unit_price: 12 | pack_size: 4 | stock_snapshot: 44"
+    }
+  ],
+  "contract_errors": []
+}
